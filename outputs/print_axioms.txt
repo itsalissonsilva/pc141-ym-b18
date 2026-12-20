@@ -1,0 +1,50 @@
+U1.Main.thm_1_2 : U1.AreaLaw
+U1.Main.thm_1_2_explicit : U1.AreaLawExplicit
+U1.Main.rem_8_1 : ∃ c,
+  ∀ (β : ℝ),
+    0 < β →
+      ∃ σ,
+        0 < σ ∧
+          ∃ R₁,
+            ∀ (C : U1.Rect),
+              R₁ ≤ C.R → R₁ ≤ C.T → U1.wilsonLoopInf β C.chain ≤ Real.exp (-σ * ↑C.R * ↑C.T + c * (↑C.R + ↑C.T))
+U1.Main.cor_1_3_rel : U1.Cor13
+U1.Main.cor_1_3 : ∃ c,
+  ∀ (n : ℕ),
+    0 < n →
+      ∀ (G : Subgroup ↥(Matrix.unitaryGroup (Fin n) ℂ)) (hG : IsClosed ↑G),
+        U1.ContainsScalars G → ∀ (β : ℝ), 0 < β → ∃ σ, 0 < σ ∧ ∃ R₁, U1.GaugeAreaLawAt G β σ R₁ c
+U1.Main.cor_1_4_rel : U1.Cor14
+U1.Main.cor_1_4 : (∀ (B : U1.Box) (β : ℝ), 0 < β → U1.GGLimit B β) ∧
+  ∃ c, ∀ (β : ℝ), 0 < β → ∃ σ, 0 < σ ∧ ∃ R₁, U1.GGAreaLawAt β σ R₁ c
+U1.Main.prop_9_1 : U1.Prop91
+'U1.Main.thm_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.thm_1_2_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.rem_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_3_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_4_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.prop_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+U1.AppendixE.lem_E_1 : U1.AppendixE.LemmaE1
+U1.AppendixE.thm_E_2 : U1.AppendixE.TheoremE2
+U1.AppendixE.lem_E_3 : U1.AppendixE.LemmaE3
+U1.AppendixE.cor_E_4 : U1.AppendixE.CorollaryE4
+U1.AppendixE.setting_realized : U1.AppendixE.RealizedWeightSpec
+U1.AppendixE.prop_E_6 : U1.AppendixE.PropositionE6
+U1.AppendixE.thm_E_8 : U1.AppendixE.TheoremE8
+U1.AppendixE.prop_E_10 : U1.AppendixE.PropositionE10
+U1.AppendixE.prop_E_12 : U1.AppendixE.PropositionE12
+'U1.AppendixE.lem_E_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.thm_E_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.lem_E_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.cor_E_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.setting_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.prop_E_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.thm_E_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.prop_E_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.prop_E_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.972s
+user	0m1.391s
+sys	0m0.643s

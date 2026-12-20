@@ -1,0 +1,613 @@
+2026-12-20T14:55:19Z
+HOME=/root
+/home/user/.lean-toolchains/lean-4.35.0-rc3-linux/bin/nanoda_bin
+/home/user/.lean-toolchains/lean-4.35.0-rc3-linux/bin/lean
+/home/user/.lean-toolchains/lean-4.35.0-rc3-linux/bin/lake
+/usr/bin/bwrap
+Resolving dependencies
+Building Challenge
+⚠ [3204/3205] Replayed Challenge
+warning: Challenge.lean:109:8: declaration uses `sorry`
+warning: Challenge.lean:205:9: declaration uses `sorry`
+warning: Challenge.lean:358:8: declaration uses `sorry`
+warning: Challenge.lean:361:8: declaration uses `sorry`
+warning: Challenge.lean:390:9: declaration uses `sorry`
+warning: Challenge.lean:450:9: declaration uses `sorry`
+warning: Challenge.lean:470:8: declaration uses `sorry`
+warning: Challenge.lean:472:8: declaration uses `sorry`
+warning: Challenge.lean:874:8: declaration uses `sorry`
+warning: Challenge.lean:876:8: declaration uses `sorry`
+warning: Challenge.lean:878:8: declaration uses `sorry`
+warning: Challenge.lean:882:8: declaration uses `sorry`
+warning: Challenge.lean:889:8: declaration uses `sorry`
+warning: Challenge.lean:893:8: declaration uses `sorry`
+warning: Challenge.lean:895:8: declaration uses `sorry`
+warning: Challenge.lean:897:8: declaration uses `sorry`
+warning: Challenge.lean:903:8: declaration uses `sorry`
+warning: Challenge.lean:905:8: declaration uses `sorry`
+warning: Challenge.lean:907:8: declaration uses `sorry`
+warning: Challenge.lean:909:8: declaration uses `sorry`
+warning: Challenge.lean:911:8: declaration uses `sorry`
+warning: Challenge.lean:913:8: declaration uses `sorry`
+warning: Challenge.lean:915:8: declaration uses `sorry`
+warning: Challenge.lean:917:8: declaration uses `sorry`
+warning: Challenge.lean:919:8: declaration uses `sorry`
+Build completed successfully (3205 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, U1.Main.thm_1_2, U1.Main.thm_1_2_explicit, U1.Main.rem_8_1, U1.Main.cor_1_3, U1.Main.cor_1_4, U1.Main.cor_1_3_rel, U1.Main.cor_1_4_rel, U1.Main.prop_9_1, U1.AppendixE.lem_E_1, U1.AppendixE.thm_E_2, U1.AppendixE.lem_E_3, U1.AppendixE.cor_E_4, U1.AppendixE.setting_realized, U1.AppendixE.prop_E_6, U1.AppendixE.thm_E_8, U1.AppendixE.prop_E_10, U1.AppendixE.prop_E_12, U1.Box.mem_bonds, U1.Box.attached_closed, U1.Box.attached_inc_eq, U1.diagMat2_mem_unitaryGroup, U1.det_diagMat2, U1.fact_two_pi_pos, U1.compactSpace_unitaryGroup, U1.compactSpace_SU2, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [3431/3836] Replayed U1.Reduction.Annealed
+warning: U1/Reduction/Annealed.lean:52:45: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:60:49: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:68:45: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:68:66: Variable name `hν` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hν
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:76:48: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3597/3836] Replayed U1.StageC.S6.Coulomb.Defs
+warning: U1/StageC/S6/Coulomb/Defs.lean:57:0: automatically included section variable(s) unused in theorem `U1.FinGraph.comp_src`:
+  [Fintype V]
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:60:0: automatically included section variable(s) unused in theorem `U1.FinGraph.exists_eq_comp`:
+  [Fintype V]
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:62:19: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:62:21: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:68:0: automatically included section variable(s) unused in theorem `U1.FinGraph.comp_root`:
+  [Fintype V]
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:123:0: automatically included section variable(s) unused in theorem `U1.FinGraph.Neutral.memRV0`:
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:200:13: This simp argument is unused:
+  mul_inv_cancel₀ h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3598/3836] Replayed U1.StageC.S6.Coulomb.PartB
+warning: U1/StageC/S6/Coulomb/PartB.lean:40:66: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:47:0: automatically included section variable(s) unused in theorem `U1.FinGraph.sum_eq_sum_nonRoot`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:75:0: automatically included section variable(s) unused in theorem `U1.FinGraph.extZ_val`:
+  [Fintype V]
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:80:0: automatically included section variable(s) unused in theorem `U1.FinGraph.extR_val`:
+  [Fintype V]
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:101:0: automatically included section variable(s) unused in theorem `U1.FinGraph.extZ_red`:
+  [Fintype V]
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:148:0: automatically included section variable(s) unused in theorem `U1.FinGraph.ztEnergy_add`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:290:0: automatically included section variable(s) unused in theorem `U1.FinGraph.hat_val`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:297:13: This simp argument is unused:
+  root_comp_root
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hat, comp_root]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3599/3836] Replayed U1.StageC.S6.Coulomb.PartC
+warning: U1/StageC/S6/Coulomb/PartC.lean:193:0: automatically included section variable(s) unused in theorem `U1.FinGraph.neutral_iff`:
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartC.lean:197:0: automatically included section variable(s) unused in theorem `U1.FinGraph.sum_mul_comp`:
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3633/3836] Replayed U1.StageC.S6.Masses.Moments
+warning: U1/StageC/S6/Masses/Moments.lean:270:41: Variable name `hMn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hMn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Masses/Moments.lean:307:5: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Masses/Moments.lean:307:34: Variable name `hCρ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCρ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3734/3836] Replayed U1.StageC.S77.PolymerGas
+warning: U1/StageC/S77/PolymerGas.lean:119:6: `dite_cond_eq_true` has been deprecated: Use `dite_eq_left_of_eq_true` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲_̲o̲f̲_̲e̲q̲_̲t̲r̲u̲e̲
+warning: U1/StageC/S77/PolymerGas.lean:132:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: U1/StageC/S77/PolymerGas.lean:147:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:204:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.mem_supp`:
+  [DecidableEq Itf]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Itf] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/PolymerGas.lean:209:8: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S77/PolymerGas.lean:262:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:267:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:267:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:269:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:270:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:270:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:273:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:276:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:278:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:279:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:287:50: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: U1/StageC/S77/PolymerGas.lean:292:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:293:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:295:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:295:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:312:25: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: U1/StageC/S77/PolymerGas.lean:392:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [3758/3836] Replayed U1.StageC.S77.Rem762
+warning: U1/StageC/S77/Rem762.lean:64:56: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S77/Rem762.lean:128:5: Variable name `ha0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3766/3836] Replayed U1.MinCut.Coarse
+warning: U1/MinCut/Coarse.lean:88:19: This simp argument is unused:
+  hk'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hk, ite_false, sub_zero, ha, hb] at hc ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3767/3836] Replayed U1.MinCut.Surface
+warning: U1/MinCut/Surface.lean:80:0: automatically included section variable(s) unused in theorem `U1.MinCut.surface_sum`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/MinCut/Surface.lean:83:5: Variable name `hη0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hη0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/MinCut/Surface.lean:201:0: automatically included section variable(s) unused in theorem `U1.MinCut.moment_of_tail`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3770/3836] Replayed U1.MinCut.Phase1
+warning: U1/MinCut/Phase1.lean:182:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/MinCut/Phase1.lean:184:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/MinCut/Phase1.lean:186:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/MinCut/Phase1.lean:188:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3779/3836] Replayed U1.MinCut.Attach57
+warning: U1/MinCut/Attach57.lean:157:6: Variable name `𝒥` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _𝒥
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/MinCut/Attach57.lean:160:6: Variable name `𝒥` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _𝒥
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/MinCut/Attach57.lean:310:25: Variable name `hQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3780/3836] Replayed U1.MinCut.Contour57
+warning: U1/MinCut/Contour57.lean:487:30: Variable name `hside` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hside
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3797/3836] Replayed U1.MinCut.Phase2.Admissible
+warning: U1/MinCut/Phase2/Admissible.lean:198:66: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3808/3836] Replayed U1.MinCut.Phase2.Units
+warning: U1/MinCut/Phase2/Units.lean:191:16: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3809/3836] Replayed U1.MinCut.Phase2.UnitsFace
+warning: U1/MinCut/Phase2/UnitsFace.lean:59:37: Variable name `hK₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3825/3836] Replayed U1.StageC.S70.KS.Loop
+warning: U1/StageC/S70/KS/Loop.lean:62:11: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S70/KS/Loop.lean:62:13: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3845/4247] Replayed U1.StageC.S70.AppE.Pol
+warning: U1/StageC/S70/AppE/Pol.lean:81:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: U1/StageC/S70/AppE/Pol.lean:81:44: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: U1/StageC/S70/AppE/Pol.lean:118:6: `fderiv_comp'` has been deprecated: Use `fderiv_fun_comp` instead
+
+Hint: Replace the deprecated name:
+  f̵d̵e̵r̵i̵v̵_̵c̵o̵m̵p̵'̵f̲d̲e̲r̲i̲v̲_̲f̲u̲n̲_̲c̲o̲m̲p̲
+⚠ [3864/4247] Replayed U1.StageC.Assembly.ALD
+warning: U1/StageC/Assembly/ALD.lean:179:13: Variable name `Δ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Δ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:179:15: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:187:14: Variable name `Δ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Δ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:198:19: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:201:16: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3915/4247] Replayed U1.StageC.S77.Localization
+warning: U1/StageC/S77/Localization.lean:256:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/Localization.lean:270:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/Localization.lean:336:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/Localization.lean:339:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: U1/StageC/S77/Localization.lean:346:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/Localization.lean:349:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: U1/StageC/S77/Localization.lean:307:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.abs_gradInd_comps`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:360:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.gradInd_union`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:372:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.bond_mem_gcomp_iff`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:404:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.cellClosed_comp`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:409:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.cellClosed_sdiff`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:416:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.mem_gcomp_of_joined`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:425:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.cellClosed_gcomp`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:440:24: Variable name `hcell` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcell
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3935/4247] Replayed U1.StageC.Consts.Step4
+warning: U1/StageC/Consts/Step4.lean:40:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: U1/StageC/Consts/Step4.lean:113:56: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3950/4247] Replayed U1.StageC.S76.B7Expand
+warning: U1/StageC/S76/B7Expand.lean:376:13: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_true_eq_false, ite_false, mul_one, reduceCtorEq, not_false_eq_true, ite_true, mul_zero,
+    zero_mul, Finset.sum_const_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: U1/StageC/S76/B7Expand.lean:494:17: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_true_eq_false, ite_false, reduceCtorEq, not_false_eq_true, ite_true, mul_one, mul_zero,
+    zero_mul, Finset.sum_const_zero, add_zero, pdList_cons, pdList_nil, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3974/4247] Replayed U1.StageC.S70.Margin
+warning: U1/StageC/S70/Margin.lean:306:48: This simp argument is unused:
+  and_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3994/4247] Replayed U1.StageC.S70.HModel
+warning: U1/StageC/S70/HModel.lean:313:30: `QuotientAddGroup.mk_out_eq_mul` has been deprecated: Use `QuotientAddGroup.mk_out_eq_add` instead
+
+Hint: Replace the deprecated name:
+  QuotientAddGroup.mk_out_eq_m̵u̵l̵a̲d̲d̲
+⚠ [4101/4247] Replayed U1.StageC.P747.Run
+warning: U1/StageC/P747/Run.lean:52:30: Variable name `hC0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [4114/4247] Replayed U1.StageC.S76.B7Forms
+warning: U1/StageC/S76/B7Forms.lean:90:62: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e2, Matrix.cons_val_zero, Matrix.cons_val_one] at h0 h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (4247 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, U1.Main.thm_1_2, U1.Main.thm_1_2_explicit, U1.Main.rem_8_1, U1.Main.cor_1_3, U1.Main.cor_1_4, U1.Main.cor_1_3_rel, U1.Main.cor_1_4_rel, U1.Main.prop_9_1, U1.AppendixE.lem_E_1, U1.AppendixE.thm_E_2, U1.AppendixE.lem_E_3, U1.AppendixE.cor_E_4, U1.AppendixE.setting_realized, U1.AppendixE.prop_E_6, U1.AppendixE.thm_E_8, U1.AppendixE.prop_E_10, U1.AppendixE.prop_E_12, U1.Box.mem_bonds, U1.Box.attached_closed, U1.Box.attached_inc_eq, U1.diagMat2_mem_unitaryGroup, U1.det_diagMat2, U1.fact_two_pi_pos, U1.compactSpace_unitaryGroup, U1.compactSpace_SU2, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	5m44.334s
+user	0m37.567s
+sys	0m2.060s
+exit=0
+2026-12-20T15:01:03Z

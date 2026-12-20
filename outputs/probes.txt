@@ -1,0 +1,8 @@
+[([0, 0, 0], 0, 1), ([0, 0, 0], 1, -1), ([0, 1, 0], 0, -1), ([1, 0, 0], 0, 1), ([1, 1, 0], 0, -1), ([2, 0, 0], 1, 1)]
+'U1.Main.thm_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.thm_1_2_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.rem_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m2.476s
+user	0m1.721s
+sys	0m0.863s

@@ -1,0 +1,63 @@
+PC-141 / YM-B18 — verdict lines of every check (full logs in outputs/)
+Generated 2026-12-20T15:02:45Z
+
+== Build (outputs/build.log)
+Build completed successfully (4291 jobs).
+real	15m34.388s
+exit=0
+   sorry warnings by file:
+     25 Challenge.lean
+
+== Axioms (outputs/print_axioms.txt)
+'U1.Main.thm_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.thm_1_2_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.rem_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_3_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_4_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.cor_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.prop_9_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.lem_E_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.thm_E_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.lem_E_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.cor_E_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.setting_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.prop_E_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.thm_E_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.prop_E_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.AppendixE.prop_E_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== Probes (outputs/probes.txt; exit 0, no errors)
+[([0, 0, 0], 0, 1), ([0, 0, 0], 1, -1), ([0, 1, 0], 0, -1), ([1, 0, 0], 0, 1), ([1, 1, 0], 0, -1), ([2, 0, 0], 1, 1)]
+'U1.Main.thm_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.thm_1_2_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U1.Main.rem_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+== lake comparator (outputs/comparator.log)
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+real	5m44.334s
+exit=0
+
+== Archive vs registered port, comments stripped (outputs/compare_archive_code_only.txt)
+archive .lean files (excluding audit/): 888; port .lean files: 891
+different and NOT explained: 2
+different, fully explained by moved declarations / added imports: 886
+identical after normalization: 0
+only in archive: []
+only in port: ['Challenge.lean', 'Solution.lean', 'U1/Defs.lean']
+   the 2 unexplained files are the two changes listed in the GitHub README, item 4:
+   U1/Model/Holonomy.lean: missing 115, added 1; unexplained missing e.g. ['  closed p := Box.isClosedPath_liftPath (Box.path_mem_bonds_of_mem_plaqs p.2)', '  i
+   U1/Model/NonAbelian.lean: missing 103, added 1; unexplained missing e.g. ['instance : CompactSpace SU2 := isCompact_iff_compactSpace.mp isClosed_SU2.isCompac
+
+== Inputs (outputs/sha256_inputs.txt)
+1526de16c0496f16b46a168f26c990af4e3796505273c3342fec17d72d763997  lean-4.35.0-rc3-linux.tar.zst
+59ddaedeea6c051e227574772faedb28d972d0ff6fdbc143259007c0568c44c7  tomar_arxiv_v1.pdf
+1816d7ae9de6044e464f322cfec685630e4f307b726c095486fb71efcf34c2d5  z23749879_u1-wilson-area-law.pdf
+a728829dd45376eeb150623ac40e9bcb8286d8650e375105625719d134c5a7a9  companion_mefyi.pdf
+67a685630af911b09c68558bdf6d363ca21c7daa9e75e3054eb293064e632e24  z24628711_u1lean-a187a42.zip
+9f8ec8a3779a3bfec56965bc9a633651cddae320
+mathlib rev c55e6e786f49471c72fbddbec5415808896aec1e

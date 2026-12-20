@@ -1,0 +1,1480 @@
+2026-12-20T14:36:31Z
+✔ [3230/3254] Built U1.Special.Hausdorff (1.5s)
+✔ [3231/3271] Built U1.Special.GammaBounds (1.8s)
+✔ [3235/3300] Built U1.Correlation.PosKernel (3.1s)
+✔ [3239/3355] Built U1.Model.Bernoulli (1.4s)
+✔ [3241/3355] Built U1.Defs (4.8s)
+✔ [3242/3355] Built U1.Numerics.Basic (1.8s)
+✔ [3244/3435] Built U1.Special.HausdorffMeasure (4.2s)
+✔ [3245/3435] Built U1.Dual.PiSum (2.6s)
+✔ [3247/3435] Built U1.Annealed.Domination (2.2s)
+✔ [3248/3435] Built U1.Cubical.Periods (1.3s)
+✔ [3249/3435] Built U1.Model.WatsonIntegral (2.3s)
+✔ [3250/3435] Built U1.Numerics.Saddle (3.2s)
+✔ [3251/3435] Built U1.Numerics.ConstBasic (1.0s)
+✔ [3252/3435] Built U1.Basic.Lattice (2.6s)
+✔ [3254/3435] Built U1.Special.BesselI (3.2s)
+✔ [3255/3435] Built U1.Numerics.ListConv (1.5s)
+✔ [3256/3435] Built U1.Geometry.BondGraph (1.7s)
+✔ [3257/3435] Built U1.Dual.ZeroModes (3.1s)
+✔ [3258/3435] Built U1.AppendixE.E12Const (3.2s)
+✔ [3259/3435] Built U1.Geometry.LoomisWhitney (1.3s)
+✔ [3260/3435] Built U1.Regularization.Phase2.Fixpoint (496ms)
+✔ [3261/3435] Built U1.Geometry.IntervalPartition (1.2s)
+✔ [3262/3435] Built U1.Regularization.Submodular (1.6s)
+✔ [3263/3435] Built U1.Regularization.Phase2.Scales (952ms)
+✔ [3264/3435] Built U1.Geometry.GridRules (2.1s)
+✔ [3265/3435] Built U1.Geometry.Runs (2.0s)
+✔ [3266/3435] Built U1.StageC.S70.Graph (2.5s)
+✔ [3267/3435] Built U1.Special.Bernstein (2.9s)
+✔ [3268/3435] Built U1.Numerics.Watson.Bridge (2.3s)
+✔ [3269/3435] Built U1.Basic.Constants (2.4s)
+✔ [3270/3435] Built U1.Cubical.Cell (3.6s)
+✔ [3271/3435] Built U1.Numerics.KStar (7.6s)
+✔ [3272/3435] Built U1.Model.SlitGraph (2.8s)
+✔ [3273/3435] Built U1.Model.Complex (1.6s)
+✔ [3274/3435] Built U1.Numerics.Constants (9.8s)
+✔ [3275/3435] Built U1.Model.Dual (7.2s)
+✔ [3276/3435] Built U1.Basic.Rect (3.5s)
+✔ [3277/3435] Built U1.Special.BesselDeriv (2.0s)
+✔ [3278/3435] Built U1.Special.BesselOrder (2.3s)
+✔ [3279/3435] Built U1.Special.BesselPoisson (4.6s)
+✔ [3280/3435] Built U1.Special.BesselSum (4.4s)
+✔ [3281/3435] Built U1.Geometry.LatticeGraph (2.3s)
+✔ [3282/3435] Built U1.Geometry.Cheeger (3.5s)
+✔ [3283/3435] Built U1.Special.BesselGen (3.7s)
+✔ [3284/3435] Built U1.AppendixE.Bessel8 (9.5s)
+✔ [3285/3435] Built U1.Regularization.SubmodularHull (3.4s)
+✔ [3286/3435] Built U1.Model.Wilson (2.0s)
+✔ [3287/3435] Built U1.Cubical.Homotopy (4.2s)
+✔ [3288/3435] Built U1.Geometry.RegBox (3.6s)
+✔ [3289/3435] Built U1.Numerics.Watson.Tail (7.4s)
+✔ [3290/3435] Built U1.Model.Holonomy (3.3s)
+✔ [3291/3435] Built U1.Geometry.Lattice (2.2s)
+✔ [3292/3435] Built U1.Special.HWMinPrinciple (5.1s)
+✔ [3293/3435] Built U1.Geometry.BoxLines (6.2s)
+✔ [3294/3435] Built U1.Numerics.ConstReg (11s)
+✔ [3295/3435] Built U1.Statement (1.6s)
+✔ [3296/3435] Built U1.Regularization.SubmodularMinimality (3.0s)
+✔ [3297/3435] Built U1.AppendixE.Weights (1.3s)
+✔ [3298/3435] Built U1.Model.Dilution (1.0s)
+✔ [3299/3435] Built U1.Model.WilsonBasic (1.9s)
+✔ [3300/3435] Built U1.Numerics.Lemma26 (7.3s)
+✔ [3301/3435] Built U1.Cubical.Bridge (1.9s)
+✔ [3302/3435] Built U1.Special.HartmanWatson (1.7s)
+✔ [3303/3435] Built U1.Geometry.LineSets (1.9s)
+✔ [3304/3435] Built U1.Model.NonAbelian (3.5s)
+✔ [3305/3435] Built U1.Geometry.BoxCheeger (3.6s)
+✔ [3306/3435] Built U1.Regularization.SubmodularBox (4.0s)
+✔ [3307/3435] Built U1.Geometry.BoxSplit (6.8s)
+✔ [3308/3435] Built U1.Geometry.BoxIso (8.6s)
+✔ [3309/3435] Built U1.Numerics.ConstStage1 (7.2s)
+✔ [3310/3435] Built U1.Dual.Fourier (3.1s)
+✔ [3311/3435] Built U1.Correlation.Ginibre (3.5s)
+✔ [3312/3435] Built U1.Interfaces (2.5s)
+✔ [3313/3435] Built U1.Numerics.Watson.Series (2.8s)
+✔ [3314/3435] Built U1.Cubical.Cochain (2.9s)
+✔ [3315/3441] Built U1.Numerics.Lemma26Model (4.6s)
+✔ [3316/3441] Built U1.Cubical.Box (2.6s)
+✔ [3317/3441] Built U1.Special.Lemma22 (2.2s)
+✔ [3318/3441] Built U1.StatementCor (1.6s)
+✔ [3319/3441] Built U1.Geometry.BoxFacts (3.8s)
+✔ [3320/3441] Built U1.Regularization.Phase2.PaySetup (7.2s)
+✔ [3321/3441] Built U1.Regularization.SubmodularSlit (8.4s)
+✔ [3322/3441] Built U1.Geometry.GridSpec (5.4s)
+✔ [3323/3441] Built U1.Cubical.Rectangle (2.8s)
+✔ [3324/3441] Built U1.Correlation.Villain (6.3s)
+✔ [3326/3441] Built U1.Numerics.Watson.Rat (5.1s)
+✔ [3327/3441] Built U1.Regularization.Segments (15s)
+✔ [3328/3441] Built U1.Cubical.Mod2 (2.2s)
+✔ [3329/3441] Built U1.Dual.FrozenData (2.6s)
+✔ [3330/3441] Built U1.Cubical.Slit (1.9s)
+✔ [3331/3441] Built U1.Cubical.BoxComplex (2.4s)
+✔ [3332/3441] Built U1.Cubical.Sphere (2.3s)
+✔ [3333/3441] Built U1.Regularization.Phase2.FaceGeom (1.7s)
+✔ [3334/3441] Built U1.Regularization.Phase2.PayHyp (2.5s)
+✔ [3335/3441] Built U1.Geometry.Coarse (1.9s)
+✔ [3336/3441] Built U1.Geometry.LoopGrid (3.0s)
+✔ [3338/3441] Built U1.Model.RectLoop (1.6s)
+✔ [3339/3441] Built U1.Correlation.Weights (1.0s)
+✔ [3340/3441] Built U1.Annealed.Measurable (2.6s)
+✔ [3341/3441] Built U1.Numerics.Watson.Final (2.1s)
+✔ [3342/3441] Built U1.Cubical.Area (2.4s)
+✔ [3343/3441] Built U1.Dual.BoxDual (3.7s)
+✔ [3344/3441] Built U1.Regularization.LineBalance (5.8s)
+✔ [3345/3441] Built U1.Cubical.Walls (3.5s)
+✔ [3346/3441] Built U1.Regularization.BlockLocal (8.5s)
+✔ [3347/3443] Built U1.Regularization.Phase2.Release (3.1s)
+✔ [3349/3450] Built U1.Regularization.Phase2.Density (3.9s)
+✔ [3350/3450] Built U1.Regularization.Phase1 (2.4s)
+✔ [3351/3450] Built U1.Cubical.FrozenRestrict (5.8s)
+✔ [3352/3450] Built U1.Numerics.Watson.RatFast (1.9s)
+✔ [3353/3450] Built U1.Correlation.Monotone (2.7s)
+✔ [3354/3450] Built U1.Annealed.Theta (2.6s)
+✔ [3355/3450] Built U1.Cubical.Linking (1.7s)
+✔ [3356/3451] Built U1.Cubical.FrozenSlit (2.8s)
+✔ [3359/3451] Built U1.Regularization.Phase2.R9 (2.2s)
+✔ [3361/3451] Built U1.Dual.Frozen (6.0s)
+✔ [3362/3451] Built U1.Regularization.LocalOpacity (4.6s)
+✔ [3363/3451] Built U1.Regularization.Phase2.State2 (2.7s)
+✔ [3364/3451] Built U1.Regularization.Seal (4.9s)
+✔ [3365/3451] Built U1.Regularization.Phase2.Reach (6.8s)
+✔ [3366/3451] Built U1.Regularization.Grid43Inst (5.7s)
+✔ [3367/3451] Built U1.AppendixE.Gibbs (1.4s)
+✔ [3368/3451] Built U1.Correlation.Phases (2.8s)
+✔ [3369/3451] Built U1.Correlation.Removal (3.2s)
+✔ [3370/3451] Built U1.Correlation.Frozen (1.9s)
+✔ [3371/3463] Built U1.Correlation.MonotonicityProofs (5.1s)
+✔ [3372/3463] Built U1.Numerics.Watson.Check (6.9s)
+✔ [3375/3463] Built U1.Annealed.Tilt (2.0s)
+✔ [3376/3463] Built U1.Reduction.DualRep (1.0s)
+✔ [3377/3463] Built U1.Regularization.Phase2.CutRule (2.1s)
+✔ [3378/3463] Built U1.Cubical.UnfrozenArea (4.4s)
+✔ [3379/3463] Built U1.Regularization.SealCount (4.1s)
+✔ [3380/3463] Built U1.Regularization.Phase2.GridFacts (3.5s)
+✔ [3381/3463] Built U1.AppendixE.GinibreType (3.3s)
+✔ [3382/3463] Built U1.AppendixE.Cube (3.1s)
+✔ [3383/3463] Built U1.AppendixE.VillainMixture (2.3s)
+✔ [3384/3463] Built U1.Regularization.Phase2.Parts (6.5s)
+✔ [3386/3466] Built U1.Correlation.Frohlich (3.5s)
+✔ [3389/3466] Built U1.Regularization.Forced (7.4s)
+✔ [3390/3466] Built U1.StageC.S70.OpNorm (1.8s)
+✔ [3391/3466] Built U1.Numerics.Watson.Consequences (3.4s)
+✔ [3392/3466] Built U1.Annealed.Normalization (2.7s)
+✔ [3393/3466] Built U1.Correlation.BoxMonotone (4.5s)
+✔ [3394/3466] Built U1.Regularization.Phase2.Faces (2.3s)
+✔ [3395/3466] Built U1.Cubical.Minimizer (3.4s)
+✔ [3397/3466] Built U1.AppendixE.Statements (1.3s)
+✔ [3398/3467] Built U1.Regularization.Phase2.Invariants (2.6s)
+✔ [3400/3467] Built U1.StageC.S70.ExpDiag (2.2s)
+✔ [3401/3467] Built U1.Correlation.Unitary (2.7s)
+✔ [3402/3467] Built U1.Annealed.Weak (2.1s)
+✔ [3403/3502] Built U1.Reduction.Monotonicity (2.3s)
+✔ [3406/3502] Built U1.Annealed.Mixture (2.7s)
+✔ [3407/3502] Built U1.Cubical.CoarseFine (5.6s)
+✔ [3408/3502] Built U1.Numerics.ConstStage2 (8.8s)
+✔ [3409/3502] Built U1.AppendixE.WilsonWeight (2.2s)
+✔ [3410/3502] Built U1.AppendixE.E3 (5.0s)
+✔ [3411/3502] Built U1.AppendixE.E10 (7.2s)
+✔ [3412/3534] Built U1.AppendixE.Fourier (2.5s)
+✔ [3415/3534] Built U1.AppendixE.CubeForms (1.7s)
+✔ [3416/3534] Built U1.Correlation.SU2 (2.2s)
+✔ [3418/3534] Built U1.Correlation.Higgs (2.9s)
+✔ [3419/3534] Built U1.Regularization.Phase2.P1Inv (4.3s)
+✔ [3422/3534] Built U1.Cubical.WeightPartition (1.8s)
+✔ [3423/3534] Built U1.StageC.S6.Partition (1.5s)
+✔ [3424/3534] Built U1.Regularization.Phase2.Terminal (6.5s)
+✔ [3425/3534] Built U1.StageC.S6.Forest (1.2s)
+✔ [3426/3534] Built U1.Annealed.Comparison (1.6s)
+✔ [3427/3534] Built U1.Regularization.Phase2.BlowUp (2.5s)
+✔ [3428/3534] Built U1.AppendixE.E2b (1.7s)
+✔ [3430/3534] Built U1.Cubical.FineBlocks (2.6s)
+✔ [3431/3534] Built U1.AppendixE.E4 (3.1s)
+✔ [3432/3534] Built U1.AppendixE.E1 (2.4s)
+✔ [3433/3534] Built U1.Dual.HermCalc (1.7s)
+✔ [3434/3534] Built U1.Special.BesselCircle (2.7s)
+✔ [3435/3534] Built U1.AppendixE.E8Assembly (2.6s)
+✔ [3437/3534] Built U1.AppendixE.E12 (7.9s)
+✔ [3438/3534] Built U1.Regularization.Phase1Out (5.4s)
+✔ [3440/3534] Built U1.AppendixE.E8CertCore (10s)
+✔ [3441/3534] Built U1.Regularization.Phase2.Construction (2.9s)
+✔ [3442/3534] Built U1.StageC.S6.ExpFormula (2.5s)
+✔ [3443/3534] Built U1.Correlation.Concentration (11s)
+✔ [3444/3534] Built U1.StageC.S6.Mobius (1.2s)
+✔ [3445/3534] Built U1.StageC.S6.Config (1.2s)
+⚠ [3446/3534] Built U1.Reduction.Annealed (1.8s)
+warning: U1/Reduction/Annealed.lean:52:45: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:60:49: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:68:45: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:68:66: Variable name `hν` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hν
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/Reduction/Annealed.lean:76:48: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3447/3534] Built U1.AppendixE.E6 (2.2s)
+✔ [3448/3534] Built U1.StageC.S6.BKAR (4.0s)
+✔ [3449/3534] Built U1.Regularization.Phase2.Cuts (5.6s)
+✔ [3450/3534] Built U1.AppendixE.E2a (5.1s)
+✔ [3451/3534] Built U1.AppendixE.Realized (4.3s)
+✔ [3453/3534] Built U1.Special.HeatZ (5.0s)
+✔ [3454/3534] Built U1.AppendixE.E8CertWilson (2.5s)
+✔ [3455/3534] Built U1.AppendixE.E8CertVillain (1.7s)
+✔ [3456/3534] Built U1.InterfacesR1 (1.8s)
+✔ [3457/3534] Built U1.Regularization.Phase2.Validity (1.0s)
+✔ [3458/3534] Built U1.StageC.S70.Tube (7.1s)
+✔ [3459/3534] Built U1.Reduction.OneBox (2.1s)
+✔ [3460/3534] Built U1.Reduction.Density (2.0s)
+✔ [3461/3534] Built U1.Regularization.Phase2.Assembly (2.3s)
+✔ [3463/3535] Built U1.StageC.S6.TreeForm (3.8s)
+✔ [3464/3535] Built U1.AppendixE.CubeDual (17s)
+✔ [3465/3535] Built U1.Correlation.GeorgiGlashow (7.0s)
+✔ [3466/3535] Built U1.Regularization.HistInv (2.5s)
+✔ [3467/3535] Built U1.Special.YukawaZ3 (2.2s)
+✔ [3468/3535] Built U1.Regularization.Phase2.FineR10 (2.5s)
+✔ [3469/3535] Built U1.Regularization.Phase2.History (1.9s)
+✔ [3470/3535] Built U1.Chain (3.7s)
+✔ [3473/3535] Built U1.Regularization.Phase2.Assembly2 (2.4s)
+✔ [3474/3535] Built U1.StageC.S6.TreeCount (1.8s)
+✔ [3475/3535] Built U1.StageC.S6.Grouping (1.7s)
+✔ [3476/3535] Built U1.AppendixEMain (1.4s)
+✔ [3477/3535] Built U1.Correlation.Corollaries (2.4s)
+✔ [3478/3535] Built U1.StageC.S6.Coeff (2.9s)
+✔ [3479/3535] Built U1.Regularization.Sparse (3.8s)
+✔ [3480/3535] Built U1.Special.YukawaProps (3.3s)
+✔ [3481/3535] Built U1.Regularization.Phase2.R3 (2.1s)
+✔ [3482/3535] Built U1.StageC.S70.Dist (1.5s)
+✔ [3483/3535] Built U1.Regularization.Phase2.Assembly3 (1.8s)
+✔ [3484/3535] Built U1.Regularization.Phase2.HistChain (1.7s)
+✔ [3485/3535] Built U1.ChainExplicit (3.4s)
+✔ [3486/3535] Built U1.StageC.S6.TreeLength (1.8s)
+✔ [3487/3538] Built U1.ChainCor (1.6s)
+✔ [3488/3538] Built U1.StageC.S6.Vertex (1.9s)
+✔ [3489/3538] Built U1.Special.YukawaPSD (2.6s)
+✔ [3490/3538] Built U1.Regularization.Giant (4.3s)
+✔ [3491/3538] Built U1.Special.YukawaK6 (3.3s)
+✔ [3492/3539] Built U1.ChainR1 (2.2s)
+✔ [3493/3539] Built U1.Special.YukawaEnergy (6.2s)
+✔ [3495/3539] Built U1.StageC.S6.LeafFirst (2.0s)
+✔ [3496/3539] Built U1.StageC.S6.Stability.Split (2.6s)
+✔ [3497/3539] Built U1.StageC.S6.TreeBound (3.1s)
+✔ [3499/3539] Built U1.Regularization.Thin (7.6s)
+✔ [3500/3541] Built U1.StageC.S6.Masses.RhoRef (6.4s)
+✔ [3503/3544] Built U1.StageC.S70.Resolvent (12s)
+✔ [3505/3544] Built U1.StageC.S6.Stability.GM8 (7.7s)
+✔ [3506/3547] Built U1.StageC.S6.Kernels.CompareZ3 (2.4s)
+✔ [3509/3552] Built U1.StageC.S6.Norms (4.4s)
+✔ [3512/3552] Built U1.StageC.S70.WallComp (1.9s)
+✔ [3515/3553] Built U1.StageC.S6.Recursive (3.9s)
+✔ [3518/3553] Built U1.StageC.S70.Shift (3.9s)
+✔ [3520/3553] Built U1.Regularization.Rest (8.0s)
+✔ [3522/3555] Built U1.StageC.S6.Level1 (2.5s)
+✔ [3524/3555] Built U1.StageC.S70.Localize (2.8s)
+✔ [3528/3555] Built U1.StageC.S6.Masses.Prop66 (8.2s)
+✔ [3530/3556] Built U1.StageC.S6.Iteration (2.2s)
+✔ [3531/3559] Built U1.StageC.S70.Elements (3.0s)
+✔ [3533/3562] Built U1.Regularization.Rest2 (5.2s)
+✔ [3535/3562] Built U1.StageC.S6.Pinned (3.2s)
+✔ [3538/3562] Built U1.StageC.S70.Tension (5.1s)
+✔ [3541/3631] Built U1.StageC.S6.Masses.Mass (8.8s)
+✔ [3602/3654] Built U1.Cubical.Tubes (4.9s)
+✔ [3604/3654] Built U1.Gaussian.Basic (3.6s)
+✔ [3605/3654] Built U1.Dual.PiSumDep (1.2s)
+✔ [3607/3654] Built U1.StageC.S6.Prop9 (10s)
+✔ [3608/3654] Built U1.Regularization.Plug (13s)
+✔ [3609/3654] Built U1.StageC.S6.BlockSum (3.2s)
+✔ [3610/3654] Built U1.Numerics.StageC.Requests (5.6s)
+✔ [3611/3663] Built U1.Cubical.TubeCount (8.3s)
+✔ [3612/3663] Built U1.StageC.S6.CoeffBounds (3.0s)
+✔ [3613/3663] Built U1.StageC.S6.Masses.AllMoments (2.6s)
+✔ [3614/3663] Built U1.StageC.S6.HeatKernel.Semigroup (2.6s)
+✔ [3615/3663] Built U1.Gaussian.Density (2.7s)
+✔ [3617/3663] Built U1.StageC.S6.Masses.Symmetry (6.3s)
+✔ [3618/3663] Built U1.StageC.S6.GasEF (2.2s)
+✔ [3619/3696] Built U1.StageC.S6.Depletion.Boundary (2.6s)
+✔ [3620/3696] Built U1.Cubical.GridFacts (2.7s)
+✔ [3621/3696] Built U1.Cubical.TubeReg (2.6s)
+✔ [3623/3696] Built U1.Regularization.Plug2 (7.3s)
+✔ [3624/3696] Built U1.StageC.S6.HeatKernel.Davies (2.8s)
+✔ [3626/3696] Built U1.StageC.S6.CoeffExp (3.5s)
+✔ [3627/3696] Built U1.Dual.Poisson (4.9s)
+✔ [3628/3696] Built U1.Special.YukawaBox (4.8s)
+✔ [3629/3696] Built U1.StageC.S76.L732a (3.4s)
+✔ [3630/3698] Built U1.Gaussian.Growth (4.0s)
+✔ [3631/3700] Built U1.Gaussian.LogDet (2.5s)
+✔ [3632/3700] Built U1.Special.YukawaDecay (7.8s)
+✔ [3633/3700] Built U1.Cubical.Alignment (5.1s)
+✔ [3635/3700] Built U1.StageC.S76.RhatDefs (4.8s)
+✔ [3636/3700] Built U1.Cubical.IfaceCount (5.7s)
+✔ [3637/3700] Built U1.StageC.S6.HeatKernel.CtfBlowup (7.7s)
+⚠ [3638/3700] Built U1.StageC.S6.Coulomb.Defs (4.8s)
+warning: U1/StageC/S6/Coulomb/Defs.lean:57:0: automatically included section variable(s) unused in theorem `U1.FinGraph.comp_src`:
+  [Fintype V]
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:60:0: automatically included section variable(s) unused in theorem `U1.FinGraph.exists_eq_comp`:
+  [Fintype V]
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:62:19: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:62:21: Variable name `y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:68:0: automatically included section variable(s) unused in theorem `U1.FinGraph.comp_root`:
+  [Fintype V]
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:123:0: automatically included section variable(s) unused in theorem `U1.FinGraph.Neutral.memRV0`:
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/Defs.lean:200:13: This simp argument is unused:
+  mul_inv_cancel₀ h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3639/3711] Built U1.StageC.S6.HeatKernel.Tail (6.3s)
+✔ [3641/3711] Built U1.StageC.S6.HeatKernel.Nash (5.0s)
+✔ [3643/3711] Built U1.StageC.S76.JYSup (5.1s)
+✔ [3644/3711] Built U1.Gaussian.IBP (4.9s)
+✔ [3645/3711] Built U1.Gaussian.Quadratic (4.2s)
+✔ [3646/3711] Built U1.Special.YukawaDecayBound (6.3s)
+✔ [3647/3711] Built U1.StageC.S6.Depletion.Shells (6.3s)
+✔ [3648/3711] Built U1.StageC.S6.Masses.RhoHat (7.2s)
+✔ [3649/3711] Built U1.StageC.S76.RhatCoeff (7.5s)
+✔ [3652/3711] Built U1.Cubical.Cells (5.5s)
+✔ [3653/3711] Built U1.StageC.S70.Untranslate (2.4s)
+✔ [3654/3748] Built U1.StageC.S6.HeatKernel.CtfIso (7.4s)
+⚠ [3655/3748] Built U1.StageC.S6.Coulomb.PartB (3.2s)
+warning: U1/StageC/S6/Coulomb/PartB.lean:40:66: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:47:0: automatically included section variable(s) unused in theorem `U1.FinGraph.sum_eq_sum_nonRoot`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:75:0: automatically included section variable(s) unused in theorem `U1.FinGraph.extZ_val`:
+  [Fintype V]
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:80:0: automatically included section variable(s) unused in theorem `U1.FinGraph.extR_val`:
+  [Fintype V]
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:101:0: automatically included section variable(s) unused in theorem `U1.FinGraph.extZ_red`:
+  [Fintype V]
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:148:0: automatically included section variable(s) unused in theorem `U1.FinGraph.ztEnergy_add`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:290:0: automatically included section variable(s) unused in theorem `U1.FinGraph.hat_val`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartB.lean:297:13: This simp argument is unused:
+  root_comp_root
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hat, comp_root]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3656/3748] Built U1.Gaussian.Convex (4.8s)
+✔ [3657/3748] Built U1.Special.YukawaBoxBound (5.4s)
+✔ [3658/3748] Built U1.StageC.S76.TableB1 (5.3s)
+✔ [3659/3748] Built U1.StageC.S6.HeatKernel.HK (8.2s)
+✔ [3660/3748] Built U1.Cubical.CellPoincare (2.8s)
+✔ [3661/3748] Built U1.StageC.S76.JYWire (2.5s)
+✔ [3663/3748] Built U1.StageC.S76.WickComb (3.4s)
+✔ [3664/3748] Built U1.StageC.S76.AppBIneq (5.7s)
+✔ [3665/3748] Built U1.Gaussian.Tilt (2.3s)
+✔ [3666/3748] Built U1.Gaussian.Interp (9.4s)
+✔ [3667/3748] Built U1.StageC.S77.Basic (1.3s)
+✔ [3668/3748] Built U1.StageC.S76.TraceR7 (2.2s)
+✔ [3669/3765] Built U1.StageC.S70.F2Bound (3.9s)
+✔ [3670/3765] Built U1.StageC.S6.HeatKernel.CtfCheeger (12s)
+✔ [3671/3765] Built U1.StageC.S77.SeedCount (2.8s)
+✔ [3672/3765] Built U1.Cluster.Beurling (4.8s)
+⚠ [3673/3765] Built U1.StageC.S6.Coulomb.PartC (3.6s)
+warning: U1/StageC/S6/Coulomb/PartC.lean:193:0: automatically included section variable(s) unused in theorem `U1.FinGraph.neutral_iff`:
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S6/Coulomb/PartC.lean:197:0: automatically included section variable(s) unused in theorem `U1.FinGraph.sum_mul_comp`:
+  [Fintype E]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3674/3765] Built U1.Gaussian.QuadraticBounds (2.8s)
+✔ [3676/3765] Built U1.StageC.S6.Kernels.BoxSelf (5.2s)
+✔ [3677/3765] Built U1.StageC.S76.L729 (5.3s)
+✔ [3678/3765] Built U1.StageC.S6.HeatKernel.Resolvent (4.9s)
+✔ [3679/3765] Built U1.StageC.S76.WickGauss (2.5s)
+✔ [3680/3765] Built U1.Cubical.CellGraph (6.8s)
+✔ [3682/3765] Built U1.Trees.Recursive (2.8s)
+✔ [3683/3765] Built U1.Gaussian.InterpParam (5.9s)
+✔ [3684/3765] Built U1.Gaussian.InterpGeneral (5.3s)
+✔ [3685/3765] Built U1.StageC.S77.AreaLaw (4.9s)
+✔ [3686/3765] Built U1.StageC.S77.Entropy (1.0s)
+✔ [3687/3765] Built U1.StageC.S77.FrozenFlux (2.5s)
+✔ [3688/3765] Built U1.Trees.Rooted (3.1s)
+✔ [3689/3766] Built U1.StageC.S6.HeatKernel.CtfPoincare (3.4s)
+✔ [3691/3766] Built U1.Cluster.ForcedArea (1.6s)
+✔ [3692/3766] Built U1.StageC.S6.Coulomb.PartD (2.1s)
+✔ [3693/3766] Built U1.StageC.S6.GasZ (2.4s)
+✔ [3694/3766] Built U1.StageC.S6.Kernels.BoxGraph (3.3s)
+✔ [3695/3766] Built U1.StageC.S76.T3 (3.9s)
+✔ [3696/3766] Built U1.StageC.S76.Gauss.Pointwise (3.8s)
+✔ [3697/3766] Built U1.Regularization.Phase2.Cells320 (3.9s)
+✔ [3699/3766] Built U1.Cubical.UCells (5.5s)
+✔ [3700/3766] Built U1.StageC.S6.HeatKernel.CovKernel (6.8s)
+✔ [3701/3766] Built U1.Trees.SIntegral (2.5s)
+⚠ [3703/3766] Built U1.StageC.S6.Masses.Moments (11s)
+warning: U1/StageC/S6/Masses/Moments.lean:270:41: Variable name `hMn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hMn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Masses/Moments.lean:307:5: Variable name `he0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S6/Masses/Moments.lean:307:34: Variable name `hCρ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hCρ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3704/3766] Built U1.Gaussian.Interpolation (3.3s)
+✔ [3705/3766] Built U1.Trees.Explore (2.9s)
+✔ [3706/3766] Built U1.StageC.S77.AreaSplit (1.5s)
+✔ [3707/3766] Built U1.StageC.S6.Kernels.Discharge (2.1s)
+✔ [3708/3766] Built U1.StageC.S6.Coulomb.Factor (2.6s)
+✔ [3709/3766] Built U1.StageC.S6.HeatKernel.OutputPoincare (2.4s)
+✔ [3710/3766] Built U1.StageC.S76.PerCell (3.6s)
+✔ [3711/3766] Built U1.Cluster.KirkwoodSalsburg (2.3s)
+✔ [3712/3766] Built U1.StageC.S76.Gauss.JYInputs (2.6s)
+✔ [3713/3768] Built U1.Regularization.Phase2.FineR5 (2.5s)
+✔ [3714/3770] Built U1.StageC.S76.T4 (6.0s)
+✔ [3715/3770] Built U1.Trees.Moments (3.7s)
+✔ [3716/3770] Built U1.Cubical.UCellPartition (5.4s)
+✔ [3717/3770] Built U1.StageC.S76.Gauss.T3Interp (1.0s)
+✔ [3718/3770] Built U1.Trees.ExploreFrom (1.9s)
+✔ [3719/3770] Built U1.Trees.Animals (1.3s)
+✔ [3720/3770] Built U1.StageC.S6.HeatKernel.CovDecay (7.4s)
+✔ [3721/3770] Built U1.StageC.S6.Coulomb.Prop63 (1.2s)
+✔ [3722/3772] Built U1.StageC.S6.Masses.Slit (2.1s)
+✔ [3724/3772] Built U1.StageC.S6.Coulomb.Lemma62 (2.7s)
+✔ [3725/3772] Built U1.StageC.S77.KSApp (1.8s)
+✔ [3727/3772] Built U1.StageC.S76.Gauss.JYBound (2.3s)
+✔ [3728/3772] Built U1.StageC.S76.P735 (3.4s)
+✔ [3729/3772] Built U1.StageC.S76.Gauss.T3Adm (2.4s)
+✔ [3730/3772] Built U1.Trees.Combined (3.2s)
+✔ [3731/3772] Built U1.StageC.S76.Gauss.F2Factor (2.1s)
+⚠ [3734/3775] Built U1.StageC.S77.PolymerGas (2.9s)
+warning: U1/StageC/S77/PolymerGas.lean:119:6: `dite_cond_eq_true` has been deprecated: Use `dite_eq_left_of_eq_true` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲_̲o̲f̲_̲e̲q̲_̲t̲r̲u̲e̲
+warning: U1/StageC/S77/PolymerGas.lean:132:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: U1/StageC/S77/PolymerGas.lean:147:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:204:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.mem_supp`:
+  [DecidableEq Itf]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Itf] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/PolymerGas.lean:209:8: Variable name `I` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _I
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S77/PolymerGas.lean:262:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:267:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:267:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:269:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:270:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:270:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:273:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:276:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:278:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:279:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:287:50: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: U1/StageC/S77/PolymerGas.lean:292:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:293:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:295:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:295:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/PolymerGas.lean:312:25: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: U1/StageC/S77/PolymerGas.lean:392:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3735/3775] Built U1.StageC.S6.Kernels.SlitZ3 (2.5s)
+✔ [3736/3775] Built U1.StageC.S76.Inputs (2.2s)
+✔ [3737/3775] Built U1.StageC.S77.PropA8 (3.6s)
+✔ [3741/3775] Built U1.StageC.S6.HeatKernel.CovPert (8.1s)
+✔ [3742/3775] Built U1.StageC.S76.Gauss.T3Assembly (3.2s)
+✔ [3743/3775] Built U1.Regularization.Phase2.UCellsOut (11s)
+✔ [3746/3777] Built U1.StageC.S6.Stability.Prop64 (1.9s)
+✔ [3747/3777] Built U1.StageC.S76.Gauss.T4Interp (1.4s)
+✔ [3748/3871] Built U1.StageC.S76.L729c (2.6s)
+✔ [3749/3907] Built U1.StageC.S76.Gauss.T3Wall (2.6s)
+✔ [3751/3907] Built U1.StageC.S77.CoreA9 (4.1s)
+✔ [3753/3907] Built U1.StageC.S76.Gauss.T4Assembly (1.5s)
+✔ [3754/3907] Built U1.StageC.S6.Window (3.1s)
+⚠ [3755/3907] Built U1.StageC.S77.Rem762 (2.9s)
+warning: U1/StageC/S77/Rem762.lean:64:56: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S77/Rem762.lean:128:5: Variable name `ha0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3756/3907] Built U1.MinCut.Bernoulli (1.5s)
+✔ [3757/3907] Built U1.Cubical.NoCross (2.7s)
+✔ [3758/3907] Built U1.Regularization.Phase2.RunSpec (7.4s)
+✔ [3759/3907] Built U1.MinCut.Phase2.Chains (2.0s)
+✔ [3760/3907] Built U1.Cubical.Timar (3.9s)
+✔ [3761/3907] Built U1.StageC.S77.MSigma (3.1s)
+✔ [3762/3907] Built U1.Regularization.Phase2.Removal (5.9s)
+✔ [3763/3907] Built U1.Cubical.BoxBonds (4.5s)
+✔ [3764/3907] Built U1.StageC.S77.Split (1.0s)
+✔ [3765/3907] Built U1.StageC.S70.KS.Walks (2.0s)
+✔ [3766/3907] Built U1.StageC.S76.L730 (2.6s)
+✔ [3768/3928] Built U1.Gaussian.Blocks (2.8s)
+✔ [3770/3928] Built U1.StageC.S70.AppE.Interp (3.3s)
+✔ [3771/3928] Built U1.Gaussian.InterpCont (6.1s)
+✔ [3772/3928] Built U1.StageC.S6.Depletion.BoxFace (3.9s)
+✔ [3773/3948] Built U1.Cubical.CellDiam (10s)
+✔ [3774/3948] Built U1.StageC.S6.Depletion.Count (7.1s)
+✔ [3775/3948] Built U1.StageC.S6.HeatKernel.Embed (3.1s)
+✔ [3776/3948] Built U1.StageC.S76.Gauss.OfInputs (3.2s)
+✔ [3777/3948] Built U1.StageC.S6.Kernels.Green (6.2s)
+✔ [3778/3948] Built U1.StageC.S77.Seeded (4.3s)
+✔ [3779/3948] Built U1.StageC.S6.CoeffGraph (3.8s)
+⚠ [3780/3948] Built U1.MinCut.Coarse (2.4s)
+warning: U1/MinCut/Coarse.lean:88:19: This simp argument is unused:
+  hk'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hk, ite_false, sub_zero, ha, hb] at hc ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3781/3948] Built U1.MinCut.Surface (2.9s)
+warning: U1/MinCut/Surface.lean:80:0: automatically included section variable(s) unused in theorem `U1.MinCut.surface_sum`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/MinCut/Surface.lean:83:5: Variable name `hη0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hη0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/MinCut/Surface.lean:201:0: automatically included section variable(s) unused in theorem `U1.MinCut.moment_of_tail`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3782/3948] Built U1.StageC.S6.Dominate (3.9s)
+✔ [3783/3948] Built U1.InterfacesR2 (1.6s)
+✔ [3784/3948] Built U1.MinCut.Phase2.Leaves (1.8s)
+✔ [3785/3948] Built U1.MinCut.Phase2.AnnConn (2.6s)
+✔ [3786/3948] Built U1.MinCut.Phase2.SepAbs (2.4s)
+✔ [3787/3948] Built U1.StageC.S77.PolyGeom (2.4s)
+✔ [3789/3948] Built U1.MinCut.Peierls (5.1s)
+✔ [3790/3948] Built U1.StageC.S70.KS.Split (1.9s)
+✔ [3791/3948] Built U1.Cluster.Packing (2.5s)
+✔ [3793/3948] Built U1.Cubical.SlitPeriods (1.9s)
+✔ [3794/3948] Built U1.Cluster.MinDist (1.1s)
+✔ [3795/3948] Built U1.Cluster.GrowthSum (2.8s)
+✔ [3796/3948] Built U1.Regularization.Phase2.HistApi (5.5s)
+⚠ [3798/3948] Built U1.StageC.S70.AppE.Pol (3.8s)
+warning: U1/StageC/S70/AppE/Pol.lean:81:13: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+warning: U1/StageC/S70/AppE/Pol.lean:81:44: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: U1/StageC/S70/AppE/Pol.lean:118:6: `fderiv_comp'` has been deprecated: Use `fderiv_fun_comp` instead
+
+Hint: Replace the deprecated name:
+  f̵d̵e̵r̵i̵v̵_̵c̵o̵m̵p̵'̵f̲d̲e̲r̲i̲v̲_̲f̲u̲n̲_̲c̲o̲m̲p̲
+✔ [3799/3948] Built U1.StageC.S70.AppE.Seq (3.0s)
+✔ [3800/3948] Built U1.StageC.S77.Potential (2.4s)
+⚠ [3801/4042] Built U1.StageC.S77.Localization (2.3s)
+warning: U1/StageC/S77/Localization.lean:256:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/Localization.lean:270:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/StageC/S77/Localization.lean:336:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/Localization.lean:339:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: U1/StageC/S77/Localization.lean:346:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: U1/StageC/S77/Localization.lean:349:34: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: U1/StageC/S77/Localization.lean:307:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.abs_gradInd_comps`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:360:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.gradInd_union`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:372:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.bond_mem_gcomp_iff`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:404:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.cellClosed_comp`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:409:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.cellClosed_sdiff`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:416:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.mem_gcomp_of_joined`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:425:0: automatically included section variable(s) unused in theorem `U1.StageC.S77.cellClosed_gcomp`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: U1/StageC/S77/Localization.lean:440:24: Variable name `hcell` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcell
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3802/4042] Built U1.StageC.S6.Depletion.FaceKernel (2.1s)
+✔ [3803/4042] Built U1.Cluster.PolyGeomA (2.0s)
+✔ [3804/4042] Built U1.Cubical.WallField (5.7s)
+✔ [3805/4042] Built U1.StageC.S6.Depletion.Region (2.8s)
+✔ [3806/4042] Built U1.StageC.S6.Dipole (3.9s)
+✔ [3807/4042] Built U1.StageC.S6.S1 (2.4s)
+✔ [3808/4042] Built U1.Regularization.Phase2.ConsSpec (1.3s)
+✔ [3809/4042] Built U1.StageC.S6.MtBounds (1.9s)
+✔ [3810/4042] Built U1.StageC.S76.Gauss.T4Local (7.4s)
+✔ [3811/4042] Built U1.StageC.S6.Depletion.Density (8.3s)
+✔ [3812/4042] Built U1.MinCut.Phase2.SepSquare (1.7s)
+✔ [3813/4042] Built U1.MinCut.Phase2.SepLinked (1.8s)
+✔ [3814/4042] Built U1.MinCut.Parts (1.8s)
+✔ [3815/4042] Built U1.StageC.S77.SeedSkel (2.2s)
+✔ [3817/4042] Built U1.Cubical.SlitRes (2.3s)
+✔ [3818/4042] Built U1.StageC.S70.KS.Resum (3.0s)
+✔ [3819/4042] Built U1.Cubical.UCellPacking (2.0s)
+✔ [3820/4042] Built U1.StageC.S77.Clusters (1.7s)
+✔ [3822/4042] Built U1.Special.LatticeBall (3.1s)
+✔ [3823/4042] Built U1.StageC.S70.AppE.Kappa (4.0s)
+✔ [3824/4042] Built U1.StageC.Unfold.Cov (2.9s)
+✔ [3825/4042] Built U1.StageC.Unfold.Lattice (2.3s)
+✔ [3826/4042] Built U1.Numerics.StageC.C3b (13s)
+✔ [3827/4042] Built U1.Gaussian.ZeroModes (4.3s)
+✔ [3828/4042] Built U1.Regularization.Phase2.CoarseIso (2.5s)
+✔ [3829/4042] Built U1.StageC.S6.HeatKernel.CtfFine (2.3s)
+✔ [3830/4043] Built U1.StageC.S6.HeatKernel.Scales (3.3s)
+✔ [3831/4043] Built U1.StageC.S76.RhatBounds (8.3s)
+✔ [3832/4043] Built U1.StageC.S76.SolidAngle (2.5s)
+✔ [3833/4043] Built U1.StageC.S76.CoreConsts (13s)
+✔ [3834/4043] Built U1.StageC.S6.Depletion.CoarseGrid (1.9s)
+✔ [3835/4043] Built U1.StageC.S6.Depletion.Deplete (3.3s)
+✔ [3836/4043] Built U1.StageC.S6.Masses.S76Inputs (3.7s)
+✔ [3837/4043] Built U1.StageC.S76.Gauss.R7 (2.6s)
+✔ [3838/4043] Built U1.MinCut.Phase2.Setting (3.6s)
+✔ [3840/4113] Built U1.StageC.S77.SeedPoly (1.9s)
+✔ [3841/4113] Built U1.MinCut.Anchored (4.2s)
+✔ [3842/4113] Built U1.StageC.S6.Masses.DecayA (10s)
+⚠ [3844/4113] Built U1.StageC.S70.KS.Loop (2.6s)
+warning: U1/StageC/S70/KS/Loop.lean:62:11: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/S70/KS/Loop.lean:62:13: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3845/4113] Built U1.StageC.S77.KSBridge (2.3s)
+✔ [3846/4113] Built U1.StageC.S6.Depletion.BridgeCoarse (9.7s)
+✔ [3847/4113] Built U1.StageC.S70.AppE.Locality (2.8s)
+✔ [3848/4212] Built U1.StageC.Unfold.Translate (2.6s)
+✔ [3850/4238] Built U1.StageC.Unfold.UBridge (2.2s)
+✔ [3851/4238] Built U1.StageC.S6.HeatKernel.OutputBlowUp (2.0s)
+✔ [3852/4238] Built U1.Numerics.StageC.C3b_b (4.6s)
+✔ [3853/4238] Built U1.StageC.S6.Depletion.Assembly (2.4s)
+✔ [3854/4238] Built U1.StageC.S76.SolidAngleGrad (4.3s)
+✔ [3855/4238] Built U1.StageC.Consts.S12 (4.5s)
+✔ [3856/4238] Built U1.MinCut.Phase2.CellVol (1.7s)
+✔ [3857/4238] Built U1.MinCut.Phase2.Classes (3.1s)
+✔ [3858/4238] Built U1.MinCut.Phase2.ShellIdx (3.7s)
+✔ [3859/4238] Built U1.Cluster.IfaceConn (2.8s)
+✔ [3860/4238] Built U1.Cluster.Kruskal (1.6s)
+✔ [3861/4238] Built U1.StageC.S77.SeedFam (2.3s)
+✔ [3863/4238] Built U1.Cluster.PlaneTreeCount (2.5s)
+✔ [3864/4238] Built U1.Cluster.RootedForest (1.1s)
+✔ [3865/4238] Built U1.StageC.S6.Masses.Stage1 (12s)
+✔ [3866/4238] Built U1.Gaussian.Wick (5.4s)
+✔ [3867/4238] Built U1.StageC.S6.Kernels.L741Sum (2.8s)
+✔ [3868/4238] Built U1.StageC.S70.Prop75 (7.0s)
+✔ [3869/4238] Built U1.StageC.P747.Locality (2.4s)
+✔ [3870/4238] Built U1.StageC.S76.Anneal.Step3 (4.2s)
+✔ [3871/4238] Built U1.StageC.S6.Masses.LemmaB1M (5.7s)
+✔ [3872/4238] Built U1.Cubical.SlitClass (2.8s)
+✔ [3873/4238] Built U1.Numerics.StageC.C4 (13s)
+✔ [3875/4238] Built U1.StageC.S70.AppE.Snoc (1.7s)
+✔ [3876/4238] Built U1.StageC.P747.Outer (2.2s)
+✔ [3877/4238] Built U1.StageC.S70.KS.Fixed (2.4s)
+✔ [3878/4238] Built U1.StageC.S77.LocalPrim (1.6s)
+✔ [3879/4238] Built U1.StageC.S6.B7.Consts (726ms)
+✔ [3880/4238] Built U1.StageC.S6.Masses.B7Step4 (1.6s)
+✔ [3881/4238] Built U1.StageC.Consts.Cdep (2.5s)
+✔ [3882/4238] Built U1.StageC.S76.RuleD (2.8s)
+✔ [3883/4238] Built U1.Cluster.Leibniz (2.5s)
+✔ [3884/4238] Built U1.StageC.S6.Masses.B7Step4Fact (1.2s)
+✔ [3885/4238] Built U1.StageC.S6.Masses.LemmaB1c (2.6s)
+✔ [3886/4238] Built U1.StageC.S6.Masses.B7Step4Count (2.0s)
+✔ [3887/4238] Built U1.Gaussian.Fourier (1.9s)
+✔ [3888/4238] Built U1.StageC.Unfold.Lebesgue (1.8s)
+✔ [3889/4238] Built U1.StageC.S6.Depletion.Output (1.0s)
+✔ [3890/4238] Built U1.StageC.S76.Pinning (5.9s)
+✔ [3891/4238] Built U1.Cluster.Counting (2.2s)
+✔ [3892/4238] Built U1.StageC.S77.SeedAnalytic (1.9s)
+✔ [3893/4238] Built U1.StageC.S76.SolidAngleBond (3.9s)
+✔ [3895/4238] Built U1.MinCut.Phase2.ShellClaim (5.1s)
+✔ [3896/4238] Built U1.StageC.S77.K2Split (2.7s)
+✔ [3897/4238] Built U1.Cluster.Steiner (2.7s)
+✔ [3898/4238] Built U1.StageC.S76.Gauss.OfStage1 (3.4s)
+✔ [3899/4238] Built U1.Cluster.PlaneForestCount (3.6s)
+✔ [3900/4238] Built U1.StageC.S76.PdLinear (2.0s)
+✔ [3901/4238] Built U1.StageC.S76.Gauss.NuLower (3.1s)
+✔ [3902/4240] Built U1.StageC.S77.LinkSum (8.7s)
+✔ [3903/4240] Built U1.StageC.S6.Thm65 (6.6s)
+✔ [3904/4240] Built U1.StageC.S76.Anneal.Consts (1.7s)
+✔ [3905/4240] Built U1.StageC.S76.L741Moments (3.6s)
+✔ [3906/4240] Built U1.StageC.S70.AppE.Induction (2.0s)
+✔ [3907/4240] Built U1.StageC.S77.Realize (3.5s)
+✔ [3908/4240] Built U1.StageC.S70.Determination (3.1s)
+✔ [3909/4240] Built U1.StageC.S70.KS.Polymers (3.5s)
+✔ [3910/4240] Built U1.StageC.S77.CellPrim (3.2s)
+✔ [3911/4240] Built U1.StageC.S76.B7RuleDMark (1.8s)
+✔ [3912/4240] Built U1.Cluster.FaaDiBruno (2.5s)
+✔ [3913/4240] Built U1.StageC.S76.L731 (13s)
+✔ [3914/4240] Built U1.StageC.S76.AppBSyntax (3.6s)
+✔ [3915/4240] Built U1.StageC.S76.C4pBound (1.0s)
+✔ [3916/4240] Built U1.Numerics.StageC.C3 (15s)
+✔ [3917/4240] Built U1.StageC.S6.Depletion.GreenBridge (1.8s)
+✔ [3918/4240] Built U1.StageC.Unfold.Assemble (2.5s)
+✔ [3919/4240] Built U1.Special.SolidAngleRect (2.2s)
+✔ [3920/4240] Built U1.StageC.S76.FarCell (3.3s)
+✔ [3921/4240] Built U1.StageC.S77.PolyBound (2.3s)
+✔ [3922/4240] Built U1.StageC.S6.Depletion.Lemma619 (6.4s)
+✔ [3923/4240] Built U1.MinCut.Phase2.ShellDist (2.3s)
+✔ [3924/4240] Built U1.StageC.S70.KS.J6Of (1.9s)
+✔ [3925/4240] Built U1.StageC.S76.NearSum (6.5s)
+✔ [3926/4240] Built U1.StageC.S77.LoopSplit (1.6s)
+✔ [3927/4240] Built U1.Trees.AnimalsAnchored (1.8s)
+✔ [3928/4240] Built U1.StageC.S6.Masses.SteinerS2 (4.3s)
+✔ [3929/4240] Built U1.StageC.S77.Count (3.5s)
+✔ [3930/4287] Built U1.StageC.S76.Gauss.Stage1R7 (3.1s)
+✔ [3932/4287] Built U1.StageC.S6.TreeSum.Data (1.9s)
+✔ [3933/4287] Built U1.Cluster.L0Ld (1.6s)
+✔ [3934/4287] Built U1.Numerics.StageC.Lam0 (1.6s)
+✔ [3935/4287] Built U1.StageC.S6.Depletion.Prop618 (15s)
+✔ [3936/4289] Built U1.StageC.S70.AppE.PolKappa (2.1s)
+✔ [3937/4289] Built U1.StageC.S76.L741Pieces (2.5s)
+✔ [3938/4289] Built U1.StageC.S70.KS.Zero (1.7s)
+✔ [3939/4289] Built U1.StageC.S77.Reexp (2.2s)
+✔ [3940/4289] Built U1.Cluster.PinningB4 (3.7s)
+✔ [3941/4289] Built U1.StageC.S76.L731r (3.9s)
+⚠ [3942/4289] Built U1.MinCut.Phase2.Admissible (4.3s)
+warning: U1/MinCut/Phase2/Admissible.lean:198:66: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3943/4289] Built U1.StageC.S76.AppBVertex (4.9s)
+✔ [3944/4289] Built U1.Trees.PlaqAnchored (1.9s)
+✔ [3945/4289] Built U1.StageC.S77.CountForest (2.7s)
+✔ [3946/4289] Built U1.StageC.S77.AreaLawInput (3.7s)
+✔ [3949/4289] Built U1.StageC.S76.Gauss.Stage1Graph (3.9s)
+✔ [3950/4289] Built U1.StageC.S76.NearCount (8.5s)
+✔ [3951/4289] Built U1.StageC.S6.Masses.LemmaB1M4 (7.6s)
+✔ [3952/4289] Built U1.Numerics.ConstMinCut (3.3s)
+✔ [3953/4289] Built U1.Numerics.Watson.HeatBridge (2.9s)
+✔ [3954/4289] Built U1.Reduction.HartmanWatson (4.3s)
+✔ [3955/4289] Built U1.Numerics.StageC.C2 (10s)
+✔ [3956/4289] Built U1.Regularization.Phase2.FineBox (3.5s)
+✔ [3957/4289] Built U1.Numerics.StageC.C1a (12s)
+✔ [3958/4289] Built U1.Numerics.StageC.C2b (11s)
+✔ [3959/4289] Built U1.Special.CoulombZ3 (1.8s)
+⚠ [3960/4289] Built U1.StageC.S6.Coulomb.NK (2.7s)
+warning: U1/StageC/S6/Coulomb/NK.lean:67:0: automatically included section variable(s) unused in theorem `U1.FinGraph.card_nonRoot`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3961/4289] Built U1.StageC.S6.Coulomb.UInv (2.9s)
+warning: U1/StageC/S6/Coulomb/UInv.lean:78:13: This simp argument is unused:
+  inv_mul_cancel₀ h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3962/4289] Built U1.StageC.S6.B7.Count (4.5s)
+✔ [3963/4289] Built U1.Special.BesselAmos (7.1s)
+✔ [3964/4289] Built U1.StageC.S6.HeatKernel.CtfDiam (3.4s)
+✔ [3966/4291] Built U1.StageC.S6.Masses.Prop66Window (2.4s)
+✔ [3967/4291] Built U1.StageC.S70.F2Laplace (2.3s)
+✔ [3968/4291] Built U1.StageC.S76.Witness (996ms)
+✔ [3969/4291] Built U1.StageC.S77.TreeForm (1.5s)
+✔ [3970/4291] Built U1.StageC.S77.LinkMST (1.4s)
+✔ [3971/4291] Built U1.StageC.S6.Depletion.Main (1.6s)
+✔ [3972/4291] Built U1.StageC.S70.AppE.Cube (2.4s)
+✔ [3973/4291] Built U1.StageC.S70.KS.Heights (2.0s)
+⚠ [3974/4291] Built Challenge (4.9s)
+warning: Challenge.lean:109:8: declaration uses `sorry`
+warning: Challenge.lean:205:9: declaration uses `sorry`
+warning: Challenge.lean:358:8: declaration uses `sorry`
+warning: Challenge.lean:361:8: declaration uses `sorry`
+warning: Challenge.lean:390:9: declaration uses `sorry`
+warning: Challenge.lean:450:9: declaration uses `sorry`
+warning: Challenge.lean:470:8: declaration uses `sorry`
+warning: Challenge.lean:472:8: declaration uses `sorry`
+warning: Challenge.lean:874:8: declaration uses `sorry`
+warning: Challenge.lean:876:8: declaration uses `sorry`
+warning: Challenge.lean:878:8: declaration uses `sorry`
+warning: Challenge.lean:882:8: declaration uses `sorry`
+warning: Challenge.lean:889:8: declaration uses `sorry`
+warning: Challenge.lean:893:8: declaration uses `sorry`
+warning: Challenge.lean:895:8: declaration uses `sorry`
+warning: Challenge.lean:897:8: declaration uses `sorry`
+warning: Challenge.lean:903:8: declaration uses `sorry`
+warning: Challenge.lean:905:8: declaration uses `sorry`
+warning: Challenge.lean:907:8: declaration uses `sorry`
+warning: Challenge.lean:909:8: declaration uses `sorry`
+warning: Challenge.lean:911:8: declaration uses `sorry`
+warning: Challenge.lean:913:8: declaration uses `sorry`
+warning: Challenge.lean:915:8: declaration uses `sorry`
+warning: Challenge.lean:917:8: declaration uses `sorry`
+warning: Challenge.lean:919:8: declaration uses `sorry`
+✔ [3976/4291] Built U1.StageC.S77.ExtBound (2.7s)
+✔ [3977/4291] Built U1.Numerics.StageC.Global (6.5s)
+✔ [3978/4291] Built U1.MinCut.Phase2.Lem515 (2.0s)
+✔ [3979/4291] Built U1.Cluster.PropB7 (3.9s)
+✔ [3981/4291] Built U1.MinCut.Phase2.FineGeom (4.0s)
+✔ [3982/4291] Built U1.StageC.S76.Gauss.OutputPrep (2.8s)
+⚠ [3983/4291] Built U1.MinCut.Phase1 (6.8s)
+warning: U1/MinCut/Phase1.lean:182:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/MinCut/Phase1.lean:184:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/MinCut/Phase1.lean:186:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: U1/MinCut/Phase1.lean:188:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [3984/4291] Built U1.StageC.S76.FnnBound (2.0s)
+✔ [3985/4291] Built U1.StageC.S77.Bridge (6.3s)
+✔ [3986/4291] Built U1.Cubical.NearRect (3.4s)
+✔ [3987/4291] Built U1.Special.BesselAsymp (3.3s)
+✔ [3988/4291] Built U1.StageC.S6.Depletion.Wire (3.8s)
+✔ [3989/4291] Built U1.StageC.S6.TreeSum.Cube (3.5s)
+✔ [3990/4291] Built U1.StageC.S77.LoopSum (2.8s)
+✔ [3991/4291] Built U1.StageC.S70.AppE.JointCont (4.3s)
+✔ [3992/4291] Built U1.StageC.S77.Localize (3.9s)
+✔ [3993/4291] Built U1.ChainR2 (2.4s)
+✔ [3994/4291] Built U1.StageC.S77.ThetaNu (3.2s)
+✔ [3996/4291] Built U1.MinCut.Phase2.Leaf (3.4s)
+✔ [3997/4291] Built U1.StageC.S6.B7.Skel (2.9s)
+✔ [3998/4291] Built U1.Numerics.StageC.C1b (13s)
+✔ [3999/4291] Built U1.MinCut.Phase2.Clusters (3.5s)
+✔ [4000/4291] Built U1.StageC.S77.X1 (1.9s)
+✔ [4001/4291] Built U1.StageC.S77.Release (1.8s)
+✔ [4002/4291] Built U1.Special.BesselAngle (2.1s)
+✔ [4003/4291] Built U1.StageC.S6.HeatKernel.OutputHK (2.5s)
+✔ [4004/4291] Built U1.StageC.S76.FnpBound (5.5s)
+✔ [4005/4291] Built U1.MinCut.Theorem (6.7s)
+✔ [4006/4291] Built U1.StageC.S6.Depletion.BoxPairs (1.7s)
+✔ [4007/4291] Built U1.StageC.S6.TreeSum.Sel (2.7s)
+✔ [4008/4291] Built U1.StageC.S70.AppE.GrowthForm (2.0s)
+✔ [4009/4291] Built U1.StageC.S70.Instance.Fourier (4.3s)
+✔ [4010/4291] Built U1.StageC.S6.Kernels.T740 (4.7s)
+✔ [4011/4291] Built U1.StageC.S77.Interfaces (3.2s)
+✔ [4012/4291] Built U1.Gaussian.Laplacian (2.1s)
+✔ [4013/4291] Built U1.Numerics.StageC.C1 (1.4s)
+✔ [4014/4291] Built U1.StageC.S6.B7.Uniform (2.9s)
+✔ [4015/4291] Built U1.StageC.S77.OutFields (2.2s)
+✔ [4016/4291] Built U1.MinCut.Zero (3.3s)
+✔ [4017/4291] Built U1.MinCut.Phase2.Charges (6.8s)
+✔ [4018/4291] Built U1.StageC.S6.HeatKernel.OutputInst (10s)
+✔ [4019/4291] Built U1.StageC.S6.Depletion.BridgeFine (5.3s)
+✔ [4020/4291] Built U1.StageC.S6.TreeSum.Factor (4.2s)
+✔ [4021/4291] Built U1.MinCut.Regime (11s)
+✔ [4022/4291] Built U1.StageC.S70.AppE.Expansion (2.3s)
+✔ [4023/4291] Built U1.StageC.S76.Anneal.Termwise (2.1s)
+✔ [4024/4291] Built U1.StageC.S70.Instance.Theta (2.1s)
+✔ [4025/4291] Built U1.StageC.S70.Instance.Terms (3.0s)
+✔ [4026/4291] Built U1.StageC.S6.B7.Refined (2.1s)
+✔ [4027/4291] Built U1.StageC.S6.Kernels.Collar (6.2s)
+✔ [4028/4291] Built U1.MinCut.Phase2.ChargeBox (4.2s)
+✔ [4029/4291] Built U1.StageC.S6.HeatKernel.OutputCells (5.6s)
+✔ [4030/4291] Built U1.StageC.S6.Depletion.BridgeCells (3.1s)
+✔ [4031/4291] Built U1.StageC.S77.FiberCount (13s)
+✔ [4032/4291] Built U1.Regularization.Phase2.WallOut (14s)
+✔ [4033/4291] Built U1.StageC.S6.TreeSum.Lin (3.3s)
+✔ [4034/4291] Built U1.StageC.S6.TreeSum.Rooting (2.7s)
+⚠ [4035/4291] Built U1.StageC.S76.B7Expand (5.6s)
+warning: U1/StageC/S76/B7Expand.lean:376:13: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_true_eq_false, ite_false, mul_one, reduceCtorEq, not_false_eq_true, ite_true, mul_zero,
+    zero_mul, Finset.sum_const_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: U1/StageC/S76/B7Expand.lean:494:17: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [not_true_eq_false, ite_false, reduceCtorEq, not_false_eq_true, ite_true, mul_one, mul_zero,
+    zero_mul, Finset.sum_const_zero, add_zero, pdList_cons, pdList_nil, and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [4036/4291] Built U1.StageC.S70.AppE.Step (2.5s)
+✔ [4037/4291] Built U1.StageC.S76.Anneal.RowsSite (2.4s)
+✔ [4038/4291] Built U1.StageC.S6.Masses.LemmaB1Cfg (3.9s)
+✔ [4039/4291] Built U1.StageC.S6.Masses.EFactorMass (2.4s)
+✔ [4040/4291] Built U1.MinCut.Field (7.2s)
+✔ [4041/4291] Built U1.StageC.Unfold.Terms (2.1s)
+✔ [4042/4291] Built U1.StageC.S76.Gauss.EBound (3.0s)
+✔ [4043/4291] Built U1.StageC.S6.Kernels.CollarOut (3.4s)
+✔ [4044/4291] Built U1.StageC.S70.Instance.Local (3.7s)
+✔ [4045/4291] Built U1.StageC.S6.HeatKernel.OutputUncond (2.1s)
+✔ [4046/4291] Built U1.StageC.S77.OutTube (2.8s)
+✔ [4047/4291] Built U1.Cubical.UCellPackingOut (5.6s)
+✔ [4048/4291] Built U1.StageC.S6.Depletion.IfaceDegree (14s)
+✔ [4049/4291] Built U1.StageC.S6.Depletion.BridgeOutput (16s)
+✔ [4050/4291] Built U1.Regularization.Phase2.WallSimple (1.6s)
+✔ [4051/4291] Built U1.Cubical.WallFieldOut (7.9s)
+✔ [4052/4291] Built U1.StageC.S6.TreeSum.Composite (2.7s)
+✔ [4053/4291] Built U1.StageC.S76.B7Terms (2.7s)
+✔ [4054/4291] Built U1.StageC.S70.AppE.IBP (3.3s)
+✔ [4055/4291] Built U1.StageC.S76.Anneal.RowsNu (2.1s)
+✔ [4056/4291] Built U1.MinCut.ConsPhase1 (4.7s)
+✔ [4057/4291] Built U1.StageC.S6.Masses.ESlotMass (7.9s)
+✔ [4058/4291] Built U1.StageC.S6.Depletion.OutIso (27s)
+✔ [4059/4291] Built U1.StageC.S6.Masses.Rep71 (3.0s)
+✔ [4060/4291] Built U1.StageC.Unfold.Invariance (2.5s)
+✔ [4061/4291] Built U1.StageC.S76.Gauss.OutputCellData (2.7s)
+✔ [4062/4291] Built U1.StageC.S6.Masses.LemmaB1CfgTail (12s)
+✔ [4063/4291] Built U1.StageC.S6.Masses.B7Step4Vertex (2.3s)
+✔ [4064/4291] Built U1.StageC.S76.Anneal.RowsG23 (4.8s)
+✔ [4065/4291] Built U1.StageC.S76.B7AtomQ (2.7s)
+✔ [4066/4291] Built U1.StageC.S76.L741G2 (2.0s)
+✔ [4067/4291] Built U1.StageC.S70.Bridge.LocalMu (1.8s)
+✔ [4068/4291] Built U1.StageC.S6.Kernels.L741Cell (9.1s)
+✔ [4069/4291] Built U1.StageC.S6.Kernels.Peierls (3.6s)
+✔ [4070/4291] Built U1.StageC.S70.Instance.Reality (3.1s)
+✔ [4071/4291] Built U1.StageC.S77.OutPoly (1.0s)
+✔ [4072/4291] Built U1.StageC.S70.Instance.LocalGrowth (5.2s)
+✔ [4073/4291] Built U1.StageC.S6.Kernels.L741E (18s)
+✔ [4074/4291] Built U1.Cubical.UCellGrowth (5.6s)
+✔ [4075/4291] Built U1.StageC.Consts.S12Cons (3.8s)
+✔ [4076/4291] Built U1.StageC.S6.Depletion.NIfaces (4.3s)
+✔ [4077/4291] Built U1.StageC.S6.Depletion.ConsDep (3.9s)
+✔ [4078/4291] Built U1.StageC.S6.Depletion.NearIfaces (6.3s)
+✔ [4079/4291] Built U1.StageC.S6.TreeSum.Integral (2.9s)
+✔ [4080/4291] Built U1.StageC.S70.AppE.Activity (3.0s)
+✔ [4081/4291] Built U1.StageC.S6.Depletion.BridgeSide (8.7s)
+✔ [4082/4291] Built U1.StageC.S6.Depletion.IfaceDist (14s)
+✔ [4083/4291] Built U1.StageC.S6.Masses.Prop73 (8.9s)
+✔ [4084/4291] Built U1.MinCut.Free57 (11s)
+✔ [4085/4291] Built U1.StageC.S6.Masses.B7Step4M4 (4.3s)
+✔ [4086/4291] Built U1.StageC.S76.Gauss.OutputCellW (10s)
+✔ [4087/4291] Built U1.StageC.S76.Anneal.RowsG2 (2.6s)
+✔ [4088/4291] Built U1.StageC.S76.B7Skel (1.9s)
+✔ [4089/4291] Built U1.Cubical.NearCells (14s)
+✔ [4090/4291] Built U1.StageC.S76.B7AtomE (1.0s)
+✔ [4091/4291] Built U1.StageC.S76.B7RefQ (3.0s)
+✔ [4092/4291] Built U1.StageC.S70.Instance.Margin (2.1s)
+✔ [4093/4291] Built U1.StageC.S6.Kernels.Prop74b (4.1s)
+✔ [4094/4291] Built U1.StageC.S6.Kernels.T740Cons (3.5s)
+⚠ [4095/4291] Built U1.StageC.Consts.Step4 (5.8s)
+warning: U1/StageC/Consts/Step4.lean:40:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: U1/StageC/Consts/Step4.lean:113:56: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4096/4291] Built U1.Numerics.StageC.LinkConst (7.1s)
+✔ [4097/4291] Built U1.StageC.S6.Depletion.CdepBound (2.9s)
+✔ [4098/4291] Built U1.StageC.S6.TreeSum.MulQ (2.4s)
+✔ [4099/4291] Built U1.StageC.S76.L741Lnr (11s)
+✔ [4100/4291] Built U1.StageC.S6.TreeSum.Stage (1.4s)
+✔ [4101/4291] Built U1.StageC.S70.AppE.Frozen (1.4s)
+✔ [4102/4291] Built U1.StageC.S6.Depletion.DepBridge (5.1s)
+✔ [4103/4291] Built U1.StageC.S76.Anneal.RowsG22 (4.6s)
+✔ [4104/4291] Built U1.StageC.S76.B7DersCount (4.1s)
+✔ [4105/4291] Built U1.MinCut.Units57 (8.9s)
+✔ [4106/4291] Built U1.StageC.S6.Masses.EFactorBound (7.4s)
+⚠ [4107/4291] Built U1.StageC.S76.B7Forms (6.3s)
+warning: U1/StageC/S76/B7Forms.lean:90:62: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e2, Matrix.cons_val_zero, Matrix.cons_val_one] at h0 h1
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [4108/4291] Built U1.StageC.S76.Anneal.RowsROmega (6.1s)
+✔ [4109/4291] Built U1.StageC.S76.Anneal.RowsG21B (4.7s)
+✔ [4110/4291] Built U1.StageC.S70.Instance.MarginV (3.3s)
+✔ [4111/4291] Built U1.StageC.S70.Instance.Inst (2.0s)
+✔ [4112/4291] Built U1.Regularization.Phase2.FineNF (23s)
+✔ [4113/4291] Built U1.Cubical.T3Cells (18s)
+✔ [4114/4291] Built U1.StageC.Unfold.Prop77 (2.7s)
+✔ [4115/4291] Built U1.StageC.S6.TreeSum.Cells (2.4s)
+✔ [4116/4291] Built U1.StageC.S70.Prop722 (3.4s)
+✔ [4117/4291] Built U1.StageC.S6.Masses.B7Step4Ders (3.2s)
+✔ [4118/4291] Built U1.StageC.S76.B7EForms (4.7s)
+✔ [4119/4291] Built U1.MinCut.Phase2.ClassesD (9.9s)
+✔ [4120/4291] Built U1.StageC.S6.Kernels.B7OneBody (3.3s)
+✔ [4121/4291] Built U1.StageC.S6.Kernels.L741 (13s)
+✔ [4122/4291] Built U1.StageC.S76.Anneal.RowsF2 (1.8s)
+✔ [4123/4291] Built U1.StageC.S6.TreeSum.Final (2.2s)
+✔ [4124/4291] Built U1.StageC.S70.Instance.Wire (3.4s)
+⚠ [4125/4291] Built U1.MinCut.Attach57 (12s)
+warning: U1/MinCut/Attach57.lean:157:6: Variable name `𝒥` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _𝒥
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/MinCut/Attach57.lean:160:6: Variable name `𝒥` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _𝒥
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/MinCut/Attach57.lean:310:25: Variable name `hQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4126/4291] Built U1.StageC.S70.EltConn (1.9s)
+✔ [4127/4291] Built U1.StageC.P747.Integrand (2.8s)
+✔ [4128/4291] Built U1.StageC.S70.Bridge.B78 (2.6s)
+⚠ [4129/4291] Built U1.StageC.S70.Margin (4.8s)
+warning: U1/StageC/S70/Margin.lean:306:48: This simp argument is unused:
+  and_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [4130/4291] Built U1.StageC.S76.B7EBound (2.9s)
+✔ [4131/4291] Built U1.Cubical.T3CellsW (10s)
+✔ [4132/4291] Built U1.MinCut.Phase2.Domination (3.3s)
+✔ [4133/4291] Built U1.MinCut.Phase2.RemovalIdx (3.1s)
+✔ [4134/4291] Built U1.StageC.S6.TreeSum.Theta (2.6s)
+✔ [4135/4291] Built U1.StageC.S76.B7BlockFam (7.6s)
+✔ [4136/4291] Built U1.StageC.S70.Instance.OfStage1 (3.5s)
+✔ [4137/4291] Built U1.StageC.S70.Instance.Poinc (1.8s)
+✔ [4138/4291] Built U1.StageC.S76.Gauss.EBoundS2 (7.3s)
+✔ [4139/4291] Built U1.StageC.S6.TreeSum.Act (2.5s)
+✔ [4140/4291] Built U1.Cluster.LinkSetupOut (4.1s)
+✔ [4141/4291] Built U1.StageC.S77.UGraph (2.4s)
+✔ [4142/4291] Built U1.StageC.S70.Instance.Stage1 (12s)
+✔ [4143/4291] Built U1.StageC.S70.KS.WilsonLoop (3.2s)
+✔ [4144/4291] Built U1.StageC.P747.Holder1 (4.1s)
+✔ [4145/4291] Built U1.StageC.S70.Instance.Model (3.8s)
+⚠ [4146/4291] Built U1.MinCut.Contour57 (14s)
+warning: U1/MinCut/Contour57.lean:487:30: Variable name `hside` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hside
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4147/4291] Built U1.StageC.S76.B7RefE (4.8s)
+✔ [4148/4291] Built U1.StageC.S76.Anneal.Step3Jth (2.2s)
+✔ [4149/4291] Built U1.StageC.S6.TreeSum.Branch (2.1s)
+✔ [4150/4291] Built U1.StageC.S6.TreeSum.Valid (1.7s)
+✔ [4151/4291] Built U1.Cubical.FarCells (10s)
+✔ [4152/4291] Built U1.StageC.S70.Instance.GeomC (2.7s)
+✔ [4153/4291] Built U1.StageC.S70.Instance.CPL (2.8s)
+⚠ [4154/4291] Built U1.MinCut.Phase2.Units (15s)
+warning: U1/MinCut/Phase2/Units.lean:191:16: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [4155/4291] Built U1.StageC.S76.Gauss.EBoundThm65 (4.2s)
+✔ [4156/4291] Built U1.StageC.S77.OutPrim (23s)
+✔ [4157/4291] Built U1.StageC.S6.TreeSum.Support (1.7s)
+✔ [4158/4291] Built U1.StageC.S6.TreeSum.ActTheta (1.4s)
+✔ [4159/4291] Built U1.StageC.S76.Gauss.OutputT4 (8.6s)
+✔ [4160/4291] Built U1.StageC.S6.Seed.OutGeom (1.6s)
+✔ [4161/4291] Built U1.StageC.S76.Anneal.Step3Cov (1.5s)
+✔ [4162/4291] Built U1.StageC.S6.B7.Reach (1.3s)
+✔ [4163/4291] Built U1.StageC.S70.KS.HeightSum (1.9s)
+✔ [4164/4291] Built U1.StageC.S70.KS.WLeField (2.2s)
+✔ [4165/4291] Built U1.StageC.S70.Instance.Out74 (1.6s)
+✔ [4166/4291] Built U1.StageC.S6.Depletion.LemB3 (2.9s)
+✔ [4167/4291] Built U1.StageC.Seed1.BlockMass (21s)
+✔ [4168/4291] Built U1.StageC.S70.Instance.ModelDet (2.1s)
+✔ [4169/4291] Built U1.StageC.S76.B7SkelE (1.6s)
+✔ [4170/4291] Built U1.MinCut.Anchor57 (3.1s)
+✔ [4171/4291] Built U1.StageC.S6.B7.Chain (1.0s)
+✔ [4172/4291] Built U1.StageC.S76.Anneal.Step3Env (2.8s)
+✔ [4173/4291] Built U1.StageC.P747.Wall (8.5s)
+✔ [4174/4291] Built U1.StageC.S6.HeatKernel.OutputCPL (1.9s)
+✔ [4175/4291] Built U1.StageC.S70.Instance.OutPoinc (3.7s)
+✔ [4176/4291] Built U1.StageC.S6.TreeSum.Support1 (2.8s)
+✔ [4177/4291] Built U1.StageC.Seed1.Analytic (3.9s)
+✔ [4178/4291] Built U1.StageC.S70.KS.HKBridge (1.9s)
+✔ [4179/4291] Built U1.StageC.S76.Gauss.CubicRowSum (9.1s)
+⚠ [4180/4291] Built U1.StageC.Assembly.ALD (3.6s)
+warning: U1/StageC/Assembly/ALD.lean:179:13: Variable name `Δ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Δ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:179:15: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:187:14: Variable name `Δ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Δ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:198:19: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: U1/StageC/Assembly/ALD.lean:201:16: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4181/4291] Built U1.StageC.S76.B7Ref (4.3s)
+✔ [4182/4291] Built U1.StageC.S76.Gauss.OutputT3 (10s)
+✔ [4183/4291] Built U1.StageC.S6.Kernels.L741Act (2.4s)
+✔ [4184/4291] Built U1.StageC.S70.Instance.Bridge (2.1s)
+✔ [4185/4291] Built U1.StageC.S70.HInst (2.8s)
+⚠ [4186/4291] Built U1.MinCut.Phase2.UnitsFace (19s)
+warning: U1/MinCut/Phase2/UnitsFace.lean:59:37: Variable name `hK₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4187/4291] Built U1.StageC.S76.B7EFacWF (5.5s)
+✔ [4188/4291] Built U1.StageC.S6.B7.SkelQ (4.4s)
+✔ [4189/4291] Built U1.StageC.S76.Anneal.Step3On (3.5s)
+✔ [4190/4291] Built U1.StageC.S6.Seed.Analytic (3.4s)
+✔ [4191/4291] Built U1.StageC.Seed1.IfaceCount (2.8s)
+✔ [4192/4291] Built U1.StageC.Assembly.Canon (1.9s)
+✔ [4193/4291] Built U1.StageC.S6.Masses.B7Step4Fits (3.1s)
+✔ [4194/4291] Built U1.StageC.S6.Depletion.MDprime (2.0s)
+✔ [4195/4291] Built U1.MinCut.ConsContour (12s)
+⚠ [4196/4291] Built U1.StageC.S70.HModel (3.2s)
+warning: U1/StageC/S70/HModel.lean:313:30: `QuotientAddGroup.mk_out_eq_mul` has been deprecated: Use `QuotientAddGroup.mk_out_eq_add` instead
+
+Hint: Replace the deprecated name:
+  QuotientAddGroup.mk_out_eq_m̵u̵l̵a̲d̲d̲
+✔ [4197/4291] Built U1.StageC.S76.B7SkelWF (4.4s)
+✔ [4198/4291] Built U1.StageC.S6.B7.CountLam (2.5s)
+✔ [4199/4291] Built U1.StageC.S6.Masses.B7Step4Slot (6.4s)
+✔ [4200/4291] Built U1.StageC.S6.B7.PerLink (1.0s)
+✔ [4201/4291] Built U1.StageC.S76.Gauss.OutputT3Cells (12s)
+✔ [4202/4291] Built U1.StageC.S6.B7.InB7 (2.1s)
+✔ [4203/4291] Built U1.StageC.S6.Seed.Out (2.1s)
+✔ [4204/4291] Built U1.StageC.Seed1.Run (1.0s)
+✔ [4205/4291] Built U1.StageC.S6.Kernels.L741Dep (2.3s)
+✔ [4206/4291] Built U1.MinCut.Phase2.Lem520 (14s)
+✔ [4207/4291] Built U1.StageC.S70.KS.WLeModel (2.2s)
+✔ [4208/4291] Built U1.StageC.P747.Instance (4.1s)
+✔ [4209/4291] Built U1.StageC.S70.Instance.OutModel (4.3s)
+✔ [4210/4291] Built U1.StageC.S76.B7SelAbs (1.8s)
+✔ [4211/4291] Built U1.StageC.S6.B7.Collapse (2.6s)
+✔ [4212/4291] Built U1.StageC.S6.B7.InB7Data (2.0s)
+✔ [4213/4291] Built U1.StageC.S6.B7.PsiRun (1.9s)
+✔ [4214/4291] Built U1.StageC.S6.B7.CellClass (1.8s)
+✔ [4215/4291] Built U1.StageC.S76.B7WF (5.4s)
+✔ [4216/4291] Built U1.StageC.S6.B7.E2bFacts (2.2s)
+✔ [4217/4291] Built U1.StageC.S6.Kernels.L741Stage1 (2.3s)
+✔ [4218/4291] Built U1.StageC.Seed1.Anch (2.8s)
+✔ [4219/4291] Built U1.StageC.S6.Kernels.L741CellVol (2.4s)
+✔ [4220/4291] Built U1.StageC.S70.KS.WLeOut (3.3s)
+✔ [4221/4291] Built U1.StageC.S70.Instance.OutGlue (2.7s)
+✔ [4222/4291] Built U1.StageC.S76.B7SelLine (2.1s)
+✔ [4223/4291] Built U1.StageC.S6.B7.Glue (1.9s)
+✔ [4224/4291] Built U1.MinCut.Phase2.Charging (8.5s)
+✔ [4225/4291] Built U1.StageC.S76.B7Witness (2.6s)
+✔ [4226/4291] Built U1.StageC.S6.Masses.B7Step4Main (5.8s)
+✔ [4227/4291] Built U1.StageC.S6.Kernels.L741Fold (4.2s)
+✔ [4228/4291] Built U1.StageC.S6.B7.InB7Anch (2.4s)
+✔ [4229/4291] Built U1.StageC.S70.KS.WLeRun (1.9s)
+✔ [4230/4291] Built U1.StageC.S76.Gauss.Holder1Out (21s)
+✔ [4231/4291] Built U1.MinCut.Phase2.Export (2.5s)
+✔ [4232/4291] Built U1.StageC.S76.B7Ends (2.9s)
+✔ [4233/4291] Built U1.StageC.Seed1.BlockPos (5.2s)
+✔ [4234/4291] Built U1.StageC.S6.Masses.B7Step4H4 (4.8s)
+✔ [4235/4291] Built U1.StageC.S6.Kernels.L741Run (5.0s)
+✔ [4236/4291] Built U1.StageC.S6.Masses.B7QMass (7.2s)
+⚠ [4237/4291] Built U1.MinCut.Phase2.Uncond (2.3s)
+warning: U1/MinCut/Phase2/Uncond.lean:65:22: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4238/4291] Built U1.StageC.S76.Gauss.OutputPrims (4.9s)
+✔ [4239/4291] Built U1.StageC.S76.B7E2b (2.8s)
+✔ [4240/4291] Built U1.MinCut.Leaf51 (4.9s)
+✔ [4241/4291] Built U1.StageC.S76.Gauss.OutputK1 (2.3s)
+✔ [4242/4291] Built U1.StageC.S6.B7.LinkNum (4.5s)
+✔ [4243/4291] Built U1.StageC.S6.B7.H4Run (1.9s)
+✔ [4244/4291] Built U1.StageC.S76.Gauss.OutputBridges (3.8s)
+✔ [4245/4291] Built U1.StageC.Assembly.Leaf (6.9s)
+✔ [4246/4291] Built U1.StageC.S6.B7.RunE2b (1.6s)
+✔ [4247/4291] Built U1.StageC.S76.Gauss.OutputNear (7.9s)
+✔ [4248/4291] Built U1.MinCut.NonVacuous (1.4s)
+✔ [4249/4291] Built U1.StageC.S76.B7E2bRun (1.7s)
+✔ [4250/4291] Built U1.StageC.Seed1.Fam (1.9s)
+✔ [4251/4291] Built U1.StageC.S6.B7.HB7Run (2.7s)
+✔ [4252/4291] Built U1.StageC.Seed1.FamCons (1.9s)
+⚠ [4253/4291] Built U1.StageC.P747.Run (5.7s)
+warning: U1/StageC/P747/Run.lean:52:30: Variable name `hC0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [4254/4291] Built U1.StageC.Seed1.FamCanon (2.7s)
+✔ [4255/4291] Built U1.StageC.P747.RunCanon (2.7s)
+✔ [4256/4291] Built U1.StageC.Seed1.FamPaper (2.1s)
+✔ [4257/4291] Built U1.StageC.S70.KS.PGRun (3.3s)
+✔ [4258/4291] Built U1.StageC.S6.B7.Fam (1.6s)
+✔ [4259/4291] Built U1.StageC.Assembly.Final (2.5s)
+✔ [4260/4291] Built U1.StageC.S76.Gauss.OutputJth (14s)
+✔ [4261/4291] Built U1.StageC.P747.M4Run (2.8s)
+✔ [4262/4291] Built U1.StageC.P747.ROmegaRun (3.4s)
+✔ [4263/4291] Built U1.StageC.S76.Gauss.OutputPG (7.3s)
+✔ [4264/4291] Built U1.StageC.S76.Anneal.Step3Out (4.3s)
+✔ [4265/4291] Built U1.StageC.P747.E2bModel (1.0s)
+✔ [4266/4291] Built U1.StageC.S76.Gauss.OutputJthIn (3.7s)
+✔ [4267/4291] Built U1.StageC.S76.Gauss.OutputJthT2 (4.2s)
+✔ [4268/4291] Built U1.StageC.S6.Masses.B7LineRun (2.4s)
+✔ [4269/4291] Built U1.Cubical.GammaCells (2.2s)
+✔ [4270/4291] Built U1.StageC.S6.B7.E2bRun (1.0s)
+✔ [4271/4291] Built U1.StageC.S76.Anneal.Step3Run (5.4s)
+✔ [4272/4291] Built U1.StageC.S76.B7E2bAtRun (10s)
+✔ [4273/4291] Built U1.StageC.S6.B7.ConstsB7 (1.7s)
+✔ [4274/4291] Built U1.StageC.S6.B7.GaussRun (1.0s)
+✔ [4275/4291] Built U1.StageC.Seed1.BlockRun (9.5s)
+✔ [4276/4291] Built U1.StageC.S6.B7.NumB7 (2.0s)
+✔ [4277/4291] Built U1.StageC.S6.B7.HB7RunAlw (2.2s)
+✔ [4278/4291] Built U1.StageC.S6.B7.E2bRunHK (1.5s)
+✔ [4279/4291] Built U1.StageC.S6.B7.H3Run (2.2s)
+✔ [4280/4291] Built U1.StageC.S76.Gauss.OutputBlockMass (10s)
+✔ [4281/4291] Built U1.StageC.S6.B7.H3RunK1 (2.2s)
+✔ [4282/4291] Built U1.StageC.S6.B7.HB7Gen (3.9s)
+✔ [4283/4291] Built U1.StageC.S6.B7.HB7Canon (2.4s)
+✔ [4284/4291] Built U1.StageC.Seed1.QMassRun (3.3s)
+✔ [4285/4291] Built U1.StageC.Assembly.QMass (1.2s)
+✔ [4286/4291] Built U1.ChainFrontier (1.7s)
+✔ [4287/4291] Built U1.MainTheorem (1.4s)
+✔ [4288/4291] Built U1 (1.2s)
+✔ [4290/4291] Built Solution (1.2s)
+Build completed successfully (4291 jobs).
+
+real	15m34.388s
+user	56m39.067s
+sys	4m4.925s
+exit=0
+2026-12-20T14:52:05Z
